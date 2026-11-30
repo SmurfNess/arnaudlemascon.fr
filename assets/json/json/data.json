@@ -1,0 +1,1681 @@
+{
+    "MENU": [
+        {
+            "STORY": {
+                "en": "About",
+                "fr": "À propos de",
+                "sp": "Acerca de"
+            },
+            "CV": {
+                "en": "Resume",
+                "fr": "curriculum vitae",
+                "sp": "curriculum vitae"
+            }
+        }
+    ],
+    "INFO": [
+        {
+            "INTRO": {
+                "en": "After several years in IT support, I decided to move into project management and develop an interest in agile culture. Curious by nature, I love to learn and discover.",
+                "fr": "Après plusieurs années dans le support informatique, j'ai choisi de m'orienter dans la gestion de projet et développer un intérêt pour la culture agile. D'un caractère curieux, j'aime apprendre et découvrir.",
+                "sp": "Tras varios años en soporte informático, decidí pasarme a la gestión de proyectos y desarrollar un interés por la cultura ágil. Soy una persona curiosa a la que le gusta aprender y descubrir."
+            },
+            "WORKING": {
+                "en": "Level (years worked)",
+                "fr": "Niveau (années travaillées)",
+                "sp": "Nivel (años trabajados)"
+            },
+            "CAT": {
+                "en": "Ness the cat",
+                "fr": "Ness le chat",
+                "sp": "Ness el gato"
+            },
+            "SUCCESS": {
+                "en": "success showcase",
+                "fr": "vitrine des succès",
+                "sp": "escaparate del éxito"
+            },
+            "HISTORY": {
+                "en": "Professional experience",
+                "fr": "Expériences professionnelles",
+                "sp": "Experiencia profesional"
+            },
+            "WORK": {
+                "en": "Projects",
+                "fr": "projets",
+                "sp": "proyectos"
+            },
+            "CONTACT": {
+                "en": "Contact",
+                "fr": "Contact",
+                "sp": "Contacto"
+            },
+            "STATUS": {
+                "en": "on a mission",
+                "fr": "en mission",
+                "sp": "en una misión"
+            },
+            "CERTIFICATE": {
+                "en": "Certifications",
+                "fr": "certifications",
+                "sp": "certificacións"
+            },
+            "LANGUAGES": {
+                "en": "Languages",
+                "fr": "Langues",
+                "sp": "idiomas"
+            },
+            "DIPLOMAS": {
+                "en": "diplomas",
+                "fr": "Diplômes",
+                "sp": "diplomas"
+            },
+            "FOOTER": {
+                "en": "&copy 2024 arnaudlemascon.fr All rights reserved.<br>Designed by palimpsest and coded in <a href='https://code.visualstudio.com/'>Visual Studio Code</a> by yours truly. Built with JS and CSS using <a href='https://getbootstrap.com/'>Bootstrap</a>.",
+                "fr": "&copy 2024 arnaudlemascon.fr Tous droits réservés.<br>Conçu par palimpseste et codé en <a href='https://code.visualstudio.com/'>Visual Studio Code</a> par votre serviteur. Construit avec JS et CSS en utilisat <a href='https://getbootstrap.com/'>Bootstrap</a>.",
+                "sp": "&copy 2024 arnaudlemascon.fr Todos los derechos reservados.<br>Diseñado por palimpsest y codificado en <a href='https://code.visualstudio.com/'>Visual Studio Code</a> por su servidor. Construido con JS y CSS utilisando <a href='https://getbootstrap.com/'>Bootstrap</a>."
+            }
+        }
+    ],
+    "ACHIEVEMENTS": [
+        {
+            "3DPrinter": [
+                {
+                    "title": {
+                        "en": "Where is Benchy ?",
+                        "fr": "Où est Benchy ?",
+                        "sp": "¿ Donde està Benchy ?"
+                    },
+                    "gallery": "3d.webp",
+                    "icon": "3d.webp",
+                    "alt": "3d",
+                    "description": {
+                        "en": "Maker since 2025",
+                        "fr": "Maker depuis 2025",
+                        "sp": "Maker desde 2025"
+                    }
+                }
+            ],
+            "LandLord": [
+                {
+                    "title": {
+                        "en": "First to the key",
+                        "fr": "Premier à la clé",
+                        "sp": "primero a la llave"
+                    },
+                    "gallery": "key.webp",
+                    "icon": "key.webp",
+                    "alt": "owner",
+                    "description": {
+                        "en": "Owner since 2024",
+                        "fr": "Propriétaire depuis 2024",
+                        "sp": "propietario desde 2024"
+                    }
+                }
+            ],
+            "mariage": [
+                {
+                    "title": {
+                        "en": "just married",
+                        "fr": "just married",
+                        "sp": "just married"
+                    },
+                    "gallery": "mariage.webp",
+                    "icon": "mariage.webp",
+                    "alt": "mariage",
+                    "description": {
+                        "en": "married in 2024",
+                        "fr": "marié en 2024",
+                        "sp": "casado en 2024"
+                    }
+                }
+            ],
+            "colombie": [
+                {
+                    "title": {
+                        "en": "Colombia",
+                        "fr": "Colombie",
+                        "sp": "Colombia"
+                    },
+                    "gallery": "travel-co.webp",
+                    "icon": "travel-co.webp",
+                    "alt": "colombie",
+                    "description": {
+                        "en": "travel to colombia in 2024",
+                        "fr": "voyage en colombie en 2024",
+                        "sp": "viaje a colombia en 2024"
+                    }
+                }
+            ],
+            "Duolingo": [
+                {
+                    "title": {
+                        "en": "Duolingo",
+                        "fr": "Duolingo",
+                        "sp": "Duolingo"
+                    },
+                    "gallery": "duo.webp",
+                    "icon": "duo.webp",
+                    "alt": "Duolingo",
+                    "description": {
+                        "en": "learning spanish since 2024",
+                        "fr": "apprentissage de l'espagnol depuis 2024",
+                        "sp": "aprender español despuè 2024"
+                    }
+                }
+            ],
+            "Green thumb": [
+                {
+                    "title": {
+                        "en": "Green thumb",
+                        "fr": "Main verte",
+                        "sp": "Pulgar verde"
+                    },
+                    "gallery": "plant.webp",
+                    "icon": "plant.webp",
+                    "alt": "Plant",
+                    "description": {
+                        "en": "try to not kill his plants since 2023",
+                        "fr": "Essaye de ne pas tuer ses plantes depuis 2023",
+                        "sp": "Intentando no matar tus plantas desde 2023"
+                    }
+                }
+            ],
+            "Climate": [
+                {
+                    "title": {
+                        "en": "Climate Dividends",
+                        "fr": "Climate Dividends",
+                        "sp": "Climate Dividends"
+                    },
+                    "gallery": "climate.webp",
+                    "icon": "climate.webp",
+                    "alt": "Team Planet",
+                    "description": {
+                        "en": "219,18 kg kg of CO2 avoided by participating to Team Planet",
+                        "fr": "219,18 kg de CO2 évités grâce à la participation à Team Planet",
+                        "sp": "219,18 kg de CO2 evitados por participar en el Equipo Planeta"
+                    }
+                }
+            ],
+            "italie": [
+                {
+                    "title": {
+                        "en": "Italia",
+                        "fr": "Italie",
+                        "sp": "Italia"
+                    },
+                    "gallery": "travel-it.webp",
+                    "icon": "travel-it.webp",
+                    "alt": "colombie",
+                    "description": {
+                        "en": "Roadtrip in Italia in 2022 (Sicilia, Roma, Florencia, Pisa and Venice)",
+                        "fr": "Roadtrip en Italie en 2022 (Sicile, Rome Florence, Pise et Venise",
+                        "sp": "Roadtrip en Italia en 2022 (Sicilia, Roma, Florencia, Pisa y Venezia"
+                    }
+                }
+            ],
+            "Guildmaster": [
+                {
+                    "title": {
+                        "en": "Guildmaster",
+                        "fr": "Guildmaster",
+                        "sp": "Guildmaster"
+                    },
+                    "gallery": "linkness.webp",
+                    "icon": "linkness.webp",
+                    "alt": "Linkness",
+                    "description": {
+                        "en": "Founder and former animator of meetup's group between 2018 and 2023",
+                        "fr": "Fondateur et ancien animateur de groupe Meetup entre 2018 et 2023",
+                        "sp": "Fondator et ancien animateur de groupe Meetup entre 2018 et 2023"
+                    }
+                }
+            ],
+            "Commit": [
+                {
+                    "title": {
+                        "en": "Commited",
+                        "fr": "Engagé",
+                        "sp": "Cometido"
+                    },
+                    "gallery": "commit.webp",
+                    "icon": "commit.webp",
+                    "alt": "colombie",
+                    "description": {
+                        "en": "Committed to gender equality and animal rights",
+                        "fr": "Engagé pour l'égalité homme-femme et les droits des animaux",
+                        "sp": "Comprometidos con la igualdad de género y los derechos de los animales"
+                    }
+                }
+            ],
+            "Tattoo": [
+                {
+                    "title": {
+                        "en": "tattooed",
+                        "fr": "Tatoué",
+                        "sp": "tatuado"
+                    },
+                    "gallery": "tattoo.webp",
+                    "icon": "tattoo.webp",
+                    "alt": "tattoo",
+                    "description": {
+                        "en": "10 tattoos",
+                        "fr": "10 tatouages",
+                        "sp": "10 tatuajes"
+                    }
+                }
+            ],
+            "Dadcat": [
+                {
+                    "title": {
+                        "en": "Dad cat",
+                        "fr": "Dad cat",
+                        "sp": "Dad cat"
+                    },
+                    "gallery": "ness.webp",
+                    "icon": "ness.webp",
+                    "alt": "ness",
+                    "description": {
+                        "en": "Cat owner",
+                        "fr": "Détenteur d'un chat",
+                        "sp": "Dueño de un gato"
+                    }
+                }
+            ],
+            "Nerd": [
+                {
+                    "title": {
+                        "en": "Nerd",
+                        "fr": "Nerd",
+                        "sp": "Nerd"
+                    },
+                    "gallery": "nerd.webp",
+                    "icon": "nerd.webp",
+                    "alt": "nerd",
+                    "description": {
+                        "en": "10 years in IT",
+                        "fr": "10 ans dans l'IT",
+                        "sp": "10 años en TI"
+                    }
+                }
+            ],
+            "art": [
+                {
+                    "title": {
+                        "en": "The Artist",
+                        "fr": "L'Artiste",
+                        "sp": "El Artisto"
+                    },
+                    "gallery": "artist.gif",
+                    "icon": "artist.webp",
+                    "alt": "art",
+                    "description": {
+                        "en": "Fine Arts graduate",
+                        "fr": "Diplômé des Beaux Arts",
+                        "sp": "Diplomado en Bellas Artes"
+                    }
+                }
+            ],
+            "Gamer": [
+                {
+                    "title": {
+                        "en": "Gamer",
+                        "fr": "Joueur",
+                        "sp": "Jugador"
+                    },
+                    "gallery": "game.webp",
+                    "icon": "game.webp",
+                    "alt": "gamer",
+                    "description": {
+                        "en": "Inveterate gamer, whether video games, board games or quizzes",
+                        "fr": "Joueur invétéré que ce soit jeux vidéo, jeux de société ou quizz",
+                        "sp": ""
+                    }
+                }
+            ],
+            "tinkerer": [
+                {
+                    "title": {
+                        "en": "tinkerer",
+                        "fr": "Bricoleur",
+                        "sp": "calderero"
+                    },
+                    "gallery": "tinkerer.webp",
+                    "icon": "tinkerer.webp",
+                    "alt": "tinkerer",
+                    "description": {
+                        "en": "Creative: web, board games, wood, CAD",
+                        "fr": "Créatif : web, jeux de société, bois, CAO",
+                        "sp": "Creatividad: web, juegos de mesa, madera, CAD"
+                    }
+                }
+            ],
+            "Picard": [
+                {
+                    "title": {
+                        "en": "Picardy potato",
+                        "fr": "Patate picarde",
+                        "sp": "Patata Picardía"
+                    },
+                    "gallery": "picard.webp",
+                    "icon": "papita.webp",
+                    "alt": "Picard",
+                    "description": {
+                        "en": "Born in Picardie",
+                        "fr": "Né en Picardy",
+                        "sp": "Nacido en Picardía"
+                    }
+                }
+            ]
+        }
+    ],
+    "POSITIONS": [
+        {
+            "201311": [
+                {
+                    "bestposition": "no",
+                    "enterprise": "Helpline",
+                    "enterpriseLogo": "ent_helpline.webp",
+                    "client": "assystem",
+                    "clientLogo": "ent_assystem.webp",
+                    "position": {
+                        "en": "Apprentice Helpdesk Agent",
+                        "fr": "Apprenti Helpdesk Agent",
+                        "sp": "Aprendiz de agente de soporte técnico"
+                    },
+                    "beginning": "01/11/2013",
+                    "ending": "01/07/2014",
+                    "description": {
+                        "en": "First assignment as part of an apprenticeship, as a Helpdesk agent for Level 0 support.",
+                        "fr": "Première mission dans le cadre d'un apprentissage, en tant qu'agent Helpdesk pour du support de Niveau 0.",
+                        "sp": "Primera misión en el marco de un aprendizaje, como agente de Helpdesk para el soporte Nivel 0."
+                    },
+                    "techno": [
+                        {
+                            "1": [
+                                {
+                                    "title": "Excel",
+                                    "logo": "excel.webp"
+                                }
+                            ],
+                            "2": [
+                                {
+                                    "title": "Windows",
+                                    "logo": "windows.webp"
+                                }
+                            ]
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environnement",
+                                "fr": "Environnement technique",
+                                "sp": "Technical environnementos"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "A first experience in a helpdesk hotline for 9 months on a work-study basis.",
+                        "fr": "Une première expérience en hotline helpdesk de 9 mois en alternance."
+                    },
+                    "Activity": {
+                        "en": [
+                            "Helpdesk level 0",
+                            "Updating operating systems",
+                            "Software installation"
+                        ],
+                        "fr": [
+                            "Helpdesk niveau 0",
+                            "Mise à jour des systèmes d’exploitations",
+                            "Installation de logiciels",
+                            "Ticketing"
+                        ]
+                    }
+                }
+            ],
+            "201408": [
+                {
+                    "bestposition": "no",
+                    "enterprise": "Spie batignolles amitec",
+                    "enterpriseLogo": "ent_sb.webp",
+                    "client": "Spie batignolles",
+                    "clientLogo": "ent_sb.webp",
+                    "position": {
+                        "en": "Apprentice computer technician",
+                        "fr": "Apprenti technicien informatique",
+                        "sp": "Aprendiz de técnico informático"
+                    },
+                    "beginning": "01/08/2014",
+                    "ending": "01/08/2016",
+                    "description": {
+                        "en": "As part of a second sandwich course, I worked as an IT technician in a 200-person center (center and head office), providing IT support, workstation preparation and some on-site installation work (local area network + photocopiers) and a project to roll out DFS to several subsidiaries.",
+                        "fr": "Dans le cadre d'une seconde alternance, j'ai été en mission en tant que technicien informatique sur un site de 200 personnes (chantier et siège), comprenant le support IT, la préparation de poste et quelques missions d'installation de chantier (réseau local + copieurs) ainsi qu'un projet de déploiement de DFS sur plusieurs filiales. ",
+                        "sp": "Como parte de un segundo curso en alternancia, trabajé como técnico informático en un centro de 200 personas (centro y oficina central), proporcionando soporte informático, preparando estaciones de trabajo y realizando algunos trabajos de instalación in situ (red local + fotocopiadoras) y un proyecto de implantación del DFS en varias filiales."
+                    },
+                    "techno": [
+                        {
+                            "1": [
+                                {
+                                    "title": "Excel",
+                                    "logo": "excel.webp"
+                                }
+                            ],
+                            "2": [
+                                {
+                                    "title": "Active Directory",
+                                    "logo": "ad.webp"
+                                }
+                            ],
+                            "3": [
+                                {
+                                    "title": "Powershell",
+                                    "logo": "powershell.webp"
+                                }
+                            ]
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environnement",
+                                "fr": "Environnement technique",
+                                "sp": "Technical environnementos"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "Second work-study program, I joined the CDS Support Department, in addition to Helpdesk tasks, I was responsible for the continued deployment of the ADFS solution across 5 subsidiaries.",
+                        "fr": "Seconde alternance, j'ai rejoins le CDS Pôle Support, en dehors des tâches de Helpdesk, j'ai eu en charge la continuité du déploiement de la solution ADFS sur 5 filiales."
+                    },
+                    "Activity": {
+                        "en": [
+                            "Level 0 and 1 Helpdesk",
+                            "Workstation Preparation",
+                            "Project Management: ADFS Solution Deployment Across Multiple Branches (Determining Requirements, Preparing, and Implementing the Solution)",
+                            "Network Equipment Setup",
+                            "Mobile Equipment Preparation",
+                            "Server Backup to Tapes"
+                        ],
+                        "fr": [
+                            "Helpdesk niveau 0 et 1",
+                            "Préparation de postes",
+                            "Gestion de projet : déploiement de solution ADFS sur plusieurs filiales (récupération du besoin, préparation et réalisation de la mise en place de la solution)",
+                            "Mise en place d'équipements réseaux",
+                            "Préparation d'équipements mobiles",
+                            "sauvegarde serveurs sur cassettes"
+                        ]
+                    }
+                }
+            ],
+            "201608": [
+                {
+                    "bestposition": "no",
+                    "enterprise": "Spie batignolles amitec",
+                    "enterpriseLogo": "ent_sb.webp",
+                    "client": "Spie batignolles",
+                    "clientLogo": "ent_sb.webp",
+                    "position": {
+                        "en": "Computer and Network Technician",
+                        "fr": "Technicien informatique et Réseau",
+                        "sp": "Técnico en Computación y Redes"
+                    },
+                    "beginning": "01/08/2016",
+                    "ending": "01/08/2018",
+                    "description": {
+                        "en": "I was hired after my internship and placed in another subsidiary, where I continued to perform most of my duties, while deploying ADF in this new subsidiary and managing its mobile fleet (4g terminal, GPRS phone and full range smartphone).",
+                        "fr": "J'ai été embauché après mon stage et placé sur une autre filiale, j'ai poursuivi l'essentiel de mes fonctions, tout en déployant l'ADF dans cette nouvelle filiale et en gérant sa flotte mobile (terminal 4g, téléphone GPRS et smartphone full range).",
+                        "sp": "Después de mis prácticas, me contrataron y me destinaron a otra filial, donde seguí desempeñando la mayor parte de mis funciones, al tiempo que desplegaba el ADF en esta nueva filial y gestionaba su parque móvil (terminal 4g, teléfono GPRS y smartphone de gama completa)."
+                    },
+                    "techno": [
+                        {
+                            "1": [
+                                {
+                                    "title": "Excel",
+                                    "logo": "excel.webp"
+                                }
+                            ],
+                            "2": [
+                                {
+                                    "title": "Easy Vista",
+                                    "logo": "ev.webp"
+                                }
+                            ],
+                            "3": [
+                                {
+                                    "title": "ITIL4",
+                                    "logo": "itil.webp"
+                                }
+                            ],
+                            "4": [
+                                {
+                                    "title": "Microsoft Office 365",
+                                    "logo": "365.webp"
+                                }
+                            ]
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environnement",
+                                "fr": "Environnement technique",
+                                "sp": "Technical environnementos"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "Still within CDS Support, I changed sites, continuing my tasks by adding the management of the subsidiary's mobile fleet.",
+                        "fr": "Toujours au sein du CDS Pôle Support, j'ai changé de site, continuant mes tâches en y ajoutant la gestion de la flotte mobile de la filiale"
+                    },
+                    "Activity": {
+                        "en": [
+                            "Level 0 and 1 Helpdesk",
+                            "Workstation Preparation",
+                            "Project Management: ADFS Solution Deployment Across Multiple Branches (Determining Requirements, Preparing, and Implementing the Solution)",
+                            "Network Equipment Implementation",
+                            "Mobile Fleet Management"
+                        ],
+                        "fr": [
+                            "Helpdesk niveau 0 et 1",
+                            "Préparation de postes",
+                            "Gestion de projet : déploiement de solution ADFS sur plusieurs filiales (récupération du besoin, préparation et réalisation de la mise en place de la solution)",
+                            "Mise en place d'équipements réseaux",
+                            "Gestionnaire de flottes mobiles"
+                        ]
+                    }
+                }
+            ],
+            "201808": [
+                {
+                    "bestposition": "no",
+                    "enterprise": "Spie batignolles amitec",
+                    "enterpriseLogo": "ent_sb.webp",
+                    "client": "Spie batignolles",
+                    "clientLogo": "ent_sb.webp",
+                    "position": {
+                        "en": "IT and Network Technician",
+                        "fr": "Technicien informatique et réseau",
+                        "sp": "Técnico Informática y Redes"
+                    },
+                    "beginning": "01/08/2018",
+                    "ending": "01/06/2022",
+                    "description": {
+                        "en": "I was given the opportunity to join the technical division, where I worked on the AD specialization. My main tasks were to create AD accounts for users, manage NTFS rights groups for all the group's subsidiaries, and update the ITSM tool's incident and request catalogs.",
+                        "fr": "J'ai eu l'opportunité de rejoindre le pôle technique où j'ai rejoins la spécialisation AD, mes tâches principales étant principalement la création de comptes AD pour les utilisateurs, la gestion des groupes de droits NTFS sur l'ensemble des filiales du groupe ainsi qu'un travail de mise à jour des catalogues des incidents et demande de  l'outils ITSM.",
+                        "sp": "Me dieron la oportunidad de incorporarme a la división técnica, donde trabajé en la especialización AD, siendo mis principales tareas crear cuentas AD para usuarios, gestionar grupos de derechos NTFS para todas las filiales del grupo y actualizar catálogos de incidencias y solicitudes de herramientas ITSM."
+                    },
+                    "techno": [
+                        {
+                            "1": [
+                                {
+                                    "title": "Excel",
+                                    "logo": "excel.webp"
+                                }
+                            ],
+                            "2": [
+                                {
+                                    "title": "Easy Vista",
+                                    "logo": "ev.webp"
+                                }
+                            ],
+                            "3": [
+                                {
+                                    "title": "Powershell",
+                                    "logo": "powershell.webp"
+                                }
+                            ],
+                            "4": [
+                                {
+                                    "title": "Microsoft Office 365",
+                                    "logo": "365.webp"
+                                }
+                            ],
+                            "5": [
+                                {
+                                    "title": "Power automate",
+                                    "logo": "pa.webp"
+                                }
+                            ]
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environnement",
+                                "fr": "Environnement technique",
+                                "sp": "Technical environnementos"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "I then joined the CDS Expertise Pole in the teams: AD/NTFS (account creation and NTFS access management) and ITSM (In charge of updating incident and request catalogs for the Support and Expertise pole), and leading Microsoft Office tools presentation workshops upon request.",
+                        "fr": "J'ai ensuite rejoins le CDS Pôle Expertise dans les équipes AD/NTFS(création de compte et gestion des accès NTFS) et ITSM(En charge de la mise à jours des catalogues d'incidents et de demandes pour le pôle Support et Expertise), et animant à la demande des atelier de présentation des outils Microsoft Office"
+                    },
+                    "Activity": {
+                        "en": [
+                            "Level 2 Helpdesk",
+                            "Network Equipment Setup",
+                            "AD Account Management",
+                            "NTFS Rights Management",
+                            "Industrialization of Recurring Tasks Using PowerShell",
+                            "Review and Update of ITSM Catalogs",
+                            "Facilitation of Microsoft Office Tools Presentation Workshops"
+                        ],
+                        "fr": [
+                            "Helpdesk niveau 2",
+                            "Mise en place d'équipements réseaux",
+                            "Gestion de compte AD",
+                            "Gestion des droits NTFS",
+                            "industrialisation des tâches récurrentes par PowerShell",
+                            "Revues et mise à jour de catalogues ITSM",
+                            "Animation d'atelier de présentation des outils Microsoft Office"
+                        ]
+                    }
+                }
+            ],
+            "202204": [
+                {
+                    "bestposition": "yes",
+                    "enterprise": "Spie batignolles amitec",
+                    "enterpriseLogo": "ent_sb.webp",
+                    "client": "Spie batignolles",
+                    "clientLogo": "ent_sb.webp",
+                    "position": {
+                        "en": "Project manager",
+                        "fr": "Chargé de projet",
+                        "sp": "Gerente de proyecto"
+                    },
+                    "beginning": "01/04/2022",
+                    "ending": "31/08/2023",
+                    "description": {
+                        "en": "After demonstrating an appetite for project management and starting to train, I was able to obtain a position as project manager for a portfolio of 2 applications, including monitoring requests for changes, their deployment, the implementation of applications in new subsidiaries and incident management with technical support for these applications.",
+                        "fr": "Après avoir démontré une appétence pour la gestion de projet et avoir commencé à me former, j'ai pu obtenir un poste de chargé de projet sur un portefeuille de 2 applications, comprenant le suivi des souhaits d'évolutions, leur déploiement, la mise en place d'application sur de nouvelles filiales et la gestion des incidents avec le support technique de ces applications.",
+                        "sp": "Tras demostrar mi interés por la gestión de proyectos y empezar a formarme, conseguí un puesto como gestor de proyectos para una cartera de 2 aplicaciones, que incluía el seguimiento de las solicitudes de cambios, su despliegue, la implantación de aplicaciones en nuevas filiales y la gestión de incidencias con el soporte técnico de estas aplicaciones."
+                    },
+                    "techno": [
+                        {
+                            "1": [
+                                {
+                                    "title": "Excel",
+                                    "logo": "excel.webp"
+                                }
+                            ],
+                            "2": [
+                                {
+                                    "title": "Service Now",
+                                    "logo": "snow.webp"
+                                }
+                            ],
+                            "3": [
+                                {
+                                    "title": "ITIL4",
+                                    "logo": "itil.webp"
+                                }
+                            ],
+                            "4": [
+                                {
+                                    "title": "Microsoft Office 365",
+                                    "logo": "365.webp"
+                                }
+                            ],
+                            "5": [
+                                {
+                                    "title": "Power automate",
+                                    "logo": "pa.webp"
+                                }
+                            ],
+                            "6": [
+                                {
+                                    "title": "Easy Vista",
+                                    "logo": "ev.webp"
+                                }
+                            ],
+                            "7": [
+                                {
+                                    "title": "Active Directory",
+                                    "logo": "ad.webp"
+                                }
+                            ]
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environnement",
+                                "fr": "Environnement technique",
+                                "sp": "Technical environnementos"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "I worked in the management of a portfolio of two applications, one of which was being deployed in the group's subsidiaries. In order to facilitate the subsidiaries' adoption, a significant part of the work was to collect their needs and transcribe them for the service provider so that they could develop the missing features.",
+                        "fr": "J'ai évolué dans la gestion d'un portefeuille de 2 applications dont une en cours de déploiement dans les filiales du groupe. Dans le but de faciliter l'adhésion des filiales une part importante du travail était de récupérer leur besoin, de le transcrire pour le prestataire pour qu'il puisse développer les fonctionnalités manquantes"
+                    },
+                    "Activity": {
+                        "en": [
+                            "Management of a portfolio of two applications",
+                            "Automation and supervision of requirements collection",
+                            "Reporting of requests and incidents"
+                        ],
+                        "fr": [
+                            "Gestion d'un portefeuille de 2 applications",
+                            "Automatisation et encadrement de la récupération des besoins",
+                            "Reporting des demandes et des incidents"
+                        ]
+                    }
+                }
+            ],
+            "202309": [
+                {
+                    "bestposition": "yes",
+                    "enterprise": "Sogeti - Capgemini",
+                    "enterpriseLogo": "ent_sogeti.webp",
+                    "client": "e.SNCF",
+                    "clientLogo": "ent_sncf.webp",
+                    "position": {
+                        "en": "application driver",
+                        "fr": "pilote de la demande",
+                        "sp": "controlador de aplicación"
+                    },
+                    "startingCap":"04/09/2023",
+                    "beginning": "11/09/2023",
+                    "ending": "19/12/2025",
+                    "description": {
+                        "en": "Managing a portfolio of around 10 applications. I support customers in the deployment of new applications and functionalities, incident management, MCO, migration and decommissioning, in compliance with current processes.",
+                        "fr": "Pilotage d'un portefeuille d'environs 10 applications. J'accompagne les clients sur le déploiement de nouvelles applications et fonctionnalités, la gestion d'incident, le MCO, la migration et le décomissionnement en respectant les process en vigueur.",
+                        "sp": "Gestiono una cartera de unas 10 aplicaciones. Asisto a los clientes en el despliegue de nuevas aplicaciones y funcionalidades, gestión de incidencias, MCO, migración y desmantelamiento de acuerdo con los procesos vigentes."
+                    },
+                    "techno": [
+                        {
+                            "1": [
+                                {
+                                    "title": "Excel",
+                                    "logo": "excel.webp"
+                                }
+                            ],
+                            "2": [
+                                {
+                                    "title": "Service Now",
+                                    "logo": "snow.webp"
+                                }
+                            ],
+                            "3": [
+                                {
+                                    "title": "ITIL4",
+                                    "logo": "itil.webp"
+                                }
+                            ],
+                            "4": [
+                                {
+                                    "title": "Microsoft Office 365",
+                                    "logo": "365.webp"
+                                }
+                            ],
+                            "5": [
+                                {
+                                    "title": "Linux",
+                                    "logo": "ubuntu.webp"
+                                }
+                            ]
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environment",
+                                "fr": "Environnement technique",
+                                "sp": "Entorno técnico"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "Managing a portfolio of up to ten applications, most of which are at the end of their life and are subject to migration and deprecation issues. Also monitoring incidents in these applications, as well as leading various bodies related to the life of the applications and drafting qualification files for new applications.",
+                        "sp": "Gestión de una cartera de hasta diez aplicaciones, la mayoría de las cuales están al final de su vida útil y están sujetas a problemas de migración y desmantelamiento. También supervisión de incidentes en estas aplicaciones, así como la dirección de diversos comités relacionados con la vida de las aplicaciones y la redacción de expedientes de calificación para nuevas aplicaciones.",
+                        "fr": "Pilotage d'un portefeuille allant jusqu'à une dizaine d'applications, la majeure partie en fin de vie et soumises à des sujets de migration et levée d'obsolescence. Egalement le suivi des incidents de ces applications, ainsi que l'animation de différentes instances inhérente à la vie des applications et la rédaction de dossier de qualifications pour de nouvelles applications"
+                    },
+                    "Activity": {
+                        "en": [
+                            "Management of a portfolio of 7 to 10 applications",
+                            "Leadership and participation in various bodies (CSO, COPROD, COPROJ, COARCH)",
+                            "Preparation of qualification files for new applications"
+                        ],
+                        "fr": [
+                            "Gestion d'un portefeuille de 7 à 10 applications",
+                            "Animation et participations aux différentes instances (CSO, COPROD, COPROJ, COARCH)",
+                            "Rédaction de dossier de qualification de nouvelles applications"
+                        ],
+                        "sp": [
+                            "Gestión de una cartera de 7 a 10 aplicaciones",
+                            "Animación y participación en las diferentes instancias (CSO, COPROD, COPROJ, COARCH)",
+                            "Redacción de un expediente de calificación de nuevas aplicaciones"
+                        ]
+                    }
+                }
+            ],
+            "202607": [
+                {
+                    "bestposition": "no",
+                    "enterprise": "Sogeti - Capgemini",
+                    "enterpriseLogo": "ent_sogeti.webp",
+                    "client": "Sogeti - Capgemini",
+                    "clientLogo": "ent_sogeti.webp",
+                    "position": {
+                        "en": "ScrumMaster / Research consultant",
+                        "fr": "ScrumMaster / Consultant recherche",
+                        "sp": "ScrumMaster / Consultor de investigación"
+                    },
+                    "beginning": "12/01/2025",
+                    "ending": "31/08/2026",
+                    "startingCap":"04/09/2023",
+                    "description": {
+                        "en": "Scrum Master and participant in research on an internal project",
+                        "fr": "ScrumMaster et participant aux recherches sur un projet interne.",
+                        "sp": "Scrum Master y participante en una investigación sobre un proyecto interno."
+                    },
+                    "techno": [
+                        {
+                            "1": [
+                                {
+                                    "title": "Excel",
+                                    "logo": "excel.webp"
+                                }
+                            ],
+                            "2": [
+                                {
+                                    "title": "Scrum",
+                                    "logo": "scrum.webp"
+                                }
+                            ],
+                            "3": [
+                                {
+                                    "title": "Microsoft Office 365",
+                                    "logo": "365.webp"
+                                }
+                            ],
+                            "4": [
+                                {
+                                    "title": "Microsoft Power Platform",
+                                    "logo": "PowerPlatform.webp"
+                                }
+                            ],
+                            "5": [
+                                {
+                                    "title": "Windows",
+                                    "logo": "windows.webp"
+                                }
+                            ],
+                            "6": [
+                                {
+                                    "title": "Azure Devops",
+                                    "logo": "azuredevops.webp"
+                                }
+                            ]
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environment",
+                                "fr": "Environnement technique",
+                                "sp": "Entorno técnico"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "During this transition period, you can translate it into an internal project.",
+                        "sp": "Durante este período de transición, es posible trabajar en un proyecto interno.",
+                        "fr": "Opportunité lors de l'interco de travailler sur un projet interne."
+                    },
+                    "Activity": {
+                        "en": [
+                            "Improvement of Excel and SharePoint work files (automation)",
+                            "Facilitation of Scrum ceremonies when necessary (Planning, Daily*, Retrospective, Review)",
+                            "Participation in the project's brainstorming sessions"
+                        ],
+                        "fr": [
+                            "Amélioration des fichiers de travaux Excel et Sharepoint (automatisation)",
+                            "Animation lorsque nécessaires des cérémonies Scrum (Planning, Daily*, Retrospective, Review)",
+                            "Participation aux travaux de réfléxion du projet"
+                        ],
+                        "sp": [
+                            "Mejora de los archivos de trabajo de Excel y SharePoint (automatización)",
+                            "Facilitación de ceremonias Scrum cuando sea necesario (Planning, Daily*, Retrospective, Review)",
+                            "Participación en las sesiones de lluvia de ideas del proyecto"
+                        ]
+                    }
+                }
+            ],
+            "202609": [
+                {
+                    "bestposition": "yes",
+                    "enterprise": "Sogeti - Capgemini",
+                    "enterpriseLogo": "ent_sogeti.webp",
+                    "client": "Enedis",
+                    "clientLogo": "Logo_enedis_header.png",
+                    "position": {
+                        "en": "OPS",
+                        "fr": "OPS",
+                        "sp": "OPS"
+                    },
+                    "beginning": "01/09/2026",
+                    "ending": "",
+                    "startingCap": "04/09/2023",
+                    "description": {
+                        "en": "OPS assignment at Enedis as a consultant through Sogeti.",
+                        "fr": "Mission OPS chez Enedis en prestation avec Sogeti.",
+                        "sp": "Misión OPS en Enedis como consultor a través de Sogeti."
+                    },
+                    "techno": [
+                        {
+                            "1": []
+                        }
+                    ],
+                    "text": [
+                        {
+                            "boss": {
+                                "en": "for",
+                                "fr": "pour",
+                                "sp": "para"
+                            },
+                            "client": {
+                                "en": "at",
+                                "fr": "chez",
+                                "sp": "en"
+                            },
+                            "current": {
+                                "en": "year(s) in ",
+                                "fr": "année(s) chez",
+                                "sp": "año(s) en"
+                            },
+                            "context": {
+                                "en": "year(s) in ",
+                                "fr": "Projet  contexte ",
+                                "sp": "año(s) en"
+                            },
+                            "task": {
+                                "en": "year(s) in ",
+                                "fr": "Activités",
+                                "sp": "año(s) en"
+                            },
+                            "tech": {
+                                "en": "Technical environment",
+                                "fr": "Environnement technique",
+                                "sp": "Entorno técnico"
+                            }
+                        }
+                    ],
+                    "storytelling": {
+                        "en": "OPS assignment at Enedis as a consultant through Sogeti.",
+                        "fr": "Mission OPS chez Enedis en prestation avec Sogeti.",
+                        "sp": "Misión OPS en Enedis como consultor a través de Sogeti."
+                    },
+                    "Activity": {
+                        "en": [],
+                        "fr": [],
+                        "sp": []
+                    }
+                }
+            ]
+        }
+    ],
+    "PROJECTS": [
+        {
+            "HOOMAN": [
+                {
+                    "title": "hooman",
+                    "link": "https://arnaudlemascon.fr/projects/hoomanbenchmark/hoomanbenchmark.html",
+                    "picture": "hooman.webp",
+                    "techno": [
+                        "JS",
+                        "HTML",
+                        "CSS"
+                    ],
+                    "description": {
+                        "en": "Remake of Chimptest by HumanBenchmark",
+                        "fr": "Remake du Chimptest de HumanBenchmark",
+                        "sp": "Remake del Chimptest de HumanBenchmark"
+                    }
+                }
+            ],
+                        "Nessling": [
+                {
+                    "title": "Nessling",
+                    "link": "https://arnaudlemascon.fr/projects/nessling/portal.html",
+                    "picture": "hooman.webp",
+                    "techno": [
+                        "JS",
+                        "HTML",
+                        "CSS",
+                        "nodeJS",
+                        "pgSQL"
+                    ],
+                    "description": {
+                        "en": "Face generator project",
+                        "fr": "rojet de générateur de visage",
+                        "sp": "Projecto de gererator de cara"
+                    }
+                }
+            ],
+                        "WrittignSpell": [
+                {
+                    "title": "WrittingSpell",
+                    "link": "https://arnaudlemascon.fr/projects/writtingspell/ws.html",
+                    "picture": "hooman.webp",
+                    "techno": [
+                        "JS",
+                        "HTML",
+                        "CSS"
+                    ],
+                    "description": {
+                        "en": "Writting spell",
+                        "fr": "Écriture de sort",
+                        "sp": "escritura de hechizos"
+                    }
+                }
+            ]
+        }
+    ],
+    "CERTIF": [
+        {
+            "CUCP": [
+                {
+                    "status": "earn",
+                    "name": {
+                        "fr": "Conduire un changement professionnel",
+                        "en": "Driving Professional Change",
+                        "sp": "Conducción del Cambio Profesional"
+                    },
+                    "description": {
+                        "fr": "",
+                        "en": "",
+                        "sp": ""
+                    },
+                    "link": "",
+                    "picture": "cert-CUCP.webp",
+                    "year": "01/2020",
+                    "grade": ""
+                }
+            ],
+            "PSM1": [
+                {
+                    "status": "earn",
+                    "name": {
+                        "fr": "Professional SCRUM Master 1",
+                        "en": "Professional SCRUM Master 1",
+                        "sp": "Professional SCRUM Master 1"
+                    },
+                    "description": {
+                        "fr": "Professional SCRUM Master 1",
+                        "en": "Professional SCRUM Master 1",
+                        "sp": "Professional SCRUM Master 1"
+                    },
+                    "link": "https://www.scrum.org/certificates/1158481",
+                    "picture": "cert-psm1.webp",
+                    "year": "01/2021",
+                    "grade": "90%"
+                }
+            ],
+            "PSC": [
+                {
+                    "status": "earn",
+                    "name": {
+                        "fr": "Professionnel SCRUM Certifié",
+                        "en": "Professional SCRUM Certified",
+                        "sp": "SCRUM Profesional Certificado"
+                    },
+                    "description": {
+                        "fr": "Professionnel SCRUM Certifié",
+                        "en": "Professional SCRUM Certified",
+                        "sp": "SCRUM Profesional Certificado"
+                    },
+                    "link": "https://eu.badgr.com/public/assertions/RgfKwvxmSkSXFOS_GJ477g",
+                    "picture": "cert-PSC.webp",
+                    "year": "01/2021",
+                    "grade": "86%"
+                }
+            ],
+            "EFSET": [
+                {
+                    "status": "earn",
+                    "name": {
+                        "fr": "EF SET : Compréhension anglais C2",
+                        "en": "EF SET : comprehension english C2",
+                        "sp": "EF SET : comprensión inglés C2"
+                    },
+                    "description": {
+                        "fr": "Compréhension de l'anglais : C2 Proficient",
+                        "en": "English comprehension : C2 Proficient",
+                        "sp": "Comprensión de inglés: C2 Proficiente"
+                    },
+                    "link": "https://cert.efset.org/89EDrE",
+                    "picture": "cert-EF2.webp",
+                    "year": "02/2023",
+                    "grade": "71%"
+                }
+            ],
+            "PSPO": [
+                {
+                    "status": "earn",
+                    "name": {
+                        "fr": "Professional SCRUM Product Owner 1",
+                        "en": "Professional SCRUM Product Owner 1",
+                        "sp": "Professional SCRUM Product Owner 1"
+                    },
+                    "description": {
+                        "fr": "Professional SCRUM Product Owner 1",
+                        "en": "Professional SCRUM Product Owner 1",
+                        "sp": "Professional SCRUM Product Owner 1"
+                    },
+                    "link": "",
+                    "picture": "cert-pspo1.webp",
+                    "year": "11/2024",
+                    "grade": "97.5%"
+                }
+            ]
+        }
+    ],
+    "DIPLOMAS": [
+        {
+            "TSMIR": [
+                {
+                    "name": "TSMIR",
+                    "description": {
+                        "en": "IT and Network Maintenance Technician",
+                        "fr": "Technicien Supérieur en Maintenance Informatique et Réseau",
+                        "sp": "Técnico de mantenimiento informático y de redes"
+                    },
+                    "start": "2014",
+                    "year": "2016",
+                    "school": "IPI école informatique",
+                    "schooltg": "IPI"
+                }
+            ],
+            "TMMI": [
+                {
+                    "name": "TMMI",
+                    "description": {
+                        "en": "IT and Network Maintenance Technician",
+                        "fr": "Technicien Maintenicien Informatique et Réseau",
+                        "sp": "Técnico de mantenimiento Informático y de Redes"
+                    },
+                    "start": "2013",
+                    "year": "2014",
+                    "school": "IPI école informatique",
+                    "schooltg": "IPI"
+                }
+            ],
+            "DNSEP": [
+                {
+                    "name": "DNSEP",
+                    "description": {
+                        "en": "National Diploma of Plastic Expression",
+                        "fr": "Diplôme National d'Expression Plastique",
+                        "sp": "Diploma nacional de Expresión Plástica"
+                    },
+                    "start": "2011",
+                    "year": "2013",
+                    "school": "Esä : École Supérieure d'Arts de Dunkerque",
+                    "schooltg": "ESA"
+                }
+            ],
+            "DNAP": [
+                {
+                    "name": "DNAP",
+                    "description": {
+                        "en": "National Diploma of Plastic Arts",
+                        "fr": "Diplome National d'Arts Plastiques",
+                        "sp": "Diploma Nacional de Artes Plásticas"
+                    },
+                    "start": "2008",
+                    "year": "2011",
+                    "school": "Esä : École Supérieure d'Arts de Dunkerque",
+                    "schooltg": "ESA"
+                }
+            ]
+        }
+    ],
+    "LANGUAGES": [
+        {
+            "FR": [
+                {
+                    "description": {
+                        "en": "French",
+                        "fr": "Français",
+                        "sp": "Frances"
+                    },
+                    "level": {
+                        "en": "Native",
+                        "fr": "Natif",
+                        "sp": "Nativo"
+                    },
+                    "icon":"fr.webp"
+                    
+                }
+            ],
+            "EN": [
+                {
+                    "description": {
+                        "en": "English",
+                        "fr": "Anglais",
+                        "sp": "Ingles"
+                    },
+                    "level": {
+                        "en": "👂 C2, 🗣️ B2",
+                        "fr": "👂 C2, 🗣️ B2",
+                        "sp": "👂 C2, 🗣️ B2"
+                    },
+                    "icon":"en.webp"
+                }
+            ],
+            "SP": [
+                {
+                    "description": {
+                        "en": "Spanish",
+                        "fr": "Espagnol",
+                        "sp": "Español"
+                    },
+                    "level": {
+                        "en": "A2",
+                        "fr": "A2",
+                        "sp": "A2"
+                    },
+                    "icon":"sp.webp"
+                }
+            ]
+        }
+    ],
+    "CAPGEMINI": [
+        {
+            "INFO": {
+                "firstName": "Arnaud",
+                "lastName": "Lemasçon",
+                "position": {
+                    "en": "Senior functional consultant",
+                    "fr": "Consultant fonctionnel confirmé",
+                    "sp": "Consultor Funcional Senior"
+                },
+                "quality": {
+                    "en": "Soft skills",
+                    "fr": "Savoir-être",
+                    "sp": "saber estar"
+                },
+                "values": {
+                    "fr": [
+                        "Créativité",
+                        "Curiosité",
+                        "Proactivité"
+                    ],
+                    "sp": [
+                        "Agilidad",
+                        "Curiosidad",
+                        "Proactividad"
+                    ],
+                    "en": [
+                        "Creativity",
+                        "Curiosity",
+                        "Proactivity"
+                    ]
+                },
+                "textDisponibility": {
+                    "en": "Available on",
+                    "fr": "Disponible au",
+                    "sp": "Disponible el"
+                },
+                "disponibility": "06/01/2026",
+                "startingWork" : "01/11/2013"
+            },
+            "SKILLS": [
+                {
+                    "nom": {
+                        "fr": "Pilotage, suivi et coordination",
+                        "en": "Steering, monitoring, and coordination",
+                        "sp": "Dirección, seguimiento y coordinación"
+                    },
+                    "niveau": 75,
+                    "description": {
+                        "fr": "Superviser, suivre et coordonner les activités pour atteindre les objectifs.",
+                        "en": "Oversee, monitor, and coordinate activities to achieve goals.",
+                        "sp": "Supervisar, monitorear y coordinar actividades para alcanzar los objetivos."
+                    }
+                },
+                {
+                    "nom": {
+                        "fr": "Organisation, planification et gestion",
+                        "en": "Organization, planning, and management",
+                        "sp": "Organización, planificación y gestión"
+                    },
+                    "niveau": 65,
+                    "description": {
+                        "fr": "Définir les priorités, gérer les ressources et planifier les tâches.",
+                        "en": "Define priorities, manage resources, and plan tasks.",
+                        "sp": "Definir prioridades, gestionar recursos y planificar tareas."
+                    }
+                },
+                {
+                    "nom": {
+                        "fr": "Travail en équipe",
+                        "en": "Teamwork",
+                        "sp": "Trabajo en equipo"
+                    },
+                    "niveau": 85,
+                    "description": {
+                        "fr": "Collaborer avec les autres pour atteindre un objectif commun.",
+                        "en": "Work with others to achieve a common goal.",
+                        "sp": "Colaborar con otros para alcanzar un objetivo común."
+                    }
+                },
+                {
+                    "nom": {
+                        "fr": "Optimisation",
+                        "en": "Optimization",
+                        "sp": "Optimización"
+                    },
+                    "niveau": 65,
+                    "description": {
+                        "fr": "Améliorer les processus et utiliser les ressources au mieux.",
+                        "en": "Improve processes and make the best use of resources.",
+                        "sp": "Mejorar procesos y aprovechar los recursos al máximo."
+                    }
+                },
+                {
+                    "nom": {
+                        "fr": "Gestion des risques et des problèmes",
+                        "en": "Risk and issue management",
+                        "sp": "Gestión de riesgos y problemas"
+                    },
+                    "niveau": 70,
+                    "description": {
+                        "fr": "Anticiper les risques et trouver des solutions.",
+                        "en": "Anticipate risks and find solutions.",
+                        "sp": "Anticipar riesgos y encontrar soluciones."
+                    }
+                },
+                {
+                    "nom": {
+                        "fr": "Communication et collaboration",
+                        "en": "Communication and collaboration",
+                        "sp": "Comunicación y colaboración"
+                    },
+                    "niveau": 85,
+                    "description": {
+                        "fr": "Capacité à recentrer les discussions et à faciliter les échanges pour une meilleure collaboration.",
+                        "en": "Ability to steer discussions and facilitate exchanges for better collaboration.",
+                        "sp": "Capacidad para centrar las discusiones y facilitar los intercambios para una mejor colaboración."
+                    }
+                },
+                {
+                    "nom": {
+                        "fr": "Adaptabilité",
+                        "en": "Adaptability",
+                        "sp": "Adaptabilidad"
+                    },
+                    "niveau": 60,
+                    "description": {
+                        "fr": "S’adapter aux changements et ajuster les plans.",
+                        "en": "Adapt to changes and adjust plans.",
+                        "sp": "Adaptarse a los cambios y ajustar los planes."
+                    }
+                },
+                {
+                    "nom": {
+                        "fr": "Développement",
+                        "en": "Development",
+                        "sp": "Desarrollo"
+                    },
+                    "niveau": 35,
+                    "description": {
+                        "fr": "Créer et améliorer des solutions.",
+                        "en": "Create and improve solutions.",
+                        "sp": "Crear y mejorar soluciones."
+                    }
+                }
+            ],
+            "SOFTSKILLS": {
+                "fr": [
+                    "Design Thinking",
+                    "Communication",
+                    "Initiative"
+                ],
+                "en": [
+                    "Design Thinking",
+                    "Communication",
+                    "Initiative"
+                ],
+                "sp": [
+                    "Design Thinking",
+                    "Comunicación",
+                    "Iniciativa"
+                ]
+            },
+            "TRANSLATIONS": {
+                "POSITIONS": {
+                    "fr": "Postes",
+                    "en": "Positions",
+                    "sp": "Puestos"
+                },
+                "CERTIFICAT": {
+                    "fr": "Certificats",
+                    "en": "Certificates",
+                    "sp": "Certificados"
+                },
+                "DIPLOMAS": {
+                    "fr": "Diplômes",
+                    "en": "Diplomas",
+                    "sp": "Diplomas"
+                },
+                "LANGUAGES": {
+                    "fr": "Langues",
+                    "en": "Languages",
+                    "sp": "Idiomas"
+                },
+                "SOFTSKILLS": {
+                    "fr": "Savoir-être",
+                    "en": "Soft Skills",
+                    "sp": "Habilidades blandas"
+                },
+                "SKILLS": {
+                    "fr": "Compétences/savoir-faire",
+                    "en": "Skills/know-how",
+                    "sp": "Habilidades/saber hacer"
+                },
+                "BP": {
+                    "en": "Significant references",
+                    "fr": "Références significatives",
+                    "sp": "Referencias significativas"
+                },
+                "XP1": {
+                    "en": " year(s) and ",
+                    "fr": " année(s) et ",
+                    "sp": " año(s) y "
+                },
+                "XP2": {
+                    "en": " months of experience",
+                    "fr": " mois d'expérience",
+                    "sp": " meses de experiencia"
+                },
+                "XP3": {
+                    "en": " months as a ",
+                    "fr": " mois en tant que ",
+                    "sp": " meses como "
+                }
+            }
+        }
+    ]
+}

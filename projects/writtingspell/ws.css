@@ -1,0 +1,179 @@
+
+    :root{
+      --left-w:360px;
+      --editor-w:1000px;
+      --gap:20px;
+      --bg:#fafafa;
+      --card-border:#ddd;
+      --svg-bg:#f9f9f9;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace;
+    }
+
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin: 18px;
+      color:#222;
+    }
+
+  #kGraph {
+    background-image: url("https://arnaudlemascon.fr/assets/pictures/ws/page.png");
+    background-size: cover;      /* ou contain */
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+    h1{ margin:0 0 12px 0; font-size:20px; }
+
+    .controls{ margin-bottom:12px; }
+    .controls button{
+      padding:8px 12px;
+      margin-right:8px;
+      border:1px solid #bbb;
+      background:white;
+      cursor:pointer;
+      border-radius:6px;
+    }
+
+    .layout{
+      display:flex;
+      gap:var(--gap);
+      align-items:flex-start;
+    }
+
+    /* LEFT - sliders */
+    .left{
+      width:var(--left-w);
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+      flex-shrink:0;
+    }
+
+    .slider-block{
+      background:var(--bg);
+      border:1px solid var(--card-border);
+      padding:10px;
+      border-radius:8px;
+    }
+
+    .slider-block label{ display:block; font-weight:600; margin-bottom:6px; }
+    .slider-block input[type="range"]{ width:100%; }
+    .slider-block .meta{ font-size:13px; margin-top:6px; color:#333; }
+    .slider-block .value{ font-family:var(--mono); margin-left:6px; }
+
+    /* CENTER - svg */
+    .center{ flex-shrink:0; }
+    svg{ background:var(--svg-bg); border:1px solid #ccc; border-radius:6px; display:block; }
+
+    /* RIGHT - editor */
+    .constants-editor{
+      width:var(--editor-w);
+      border-left:1px solid #e0e0e0;
+      padding-left:16px;
+      box-sizing:border-box;
+      flex-shrink:0;
+    }
+
+    .constants-editor h2{ margin-top:0; margin-bottom:8px; font-size:16px; }
+
+    .constants-editor table{
+      width:100%;
+      border-collapse:collapse;
+      font-size:13px;
+    }
+
+    .constants-editor th, .constants-editor td{
+      border:1px solid #e6e6e6;
+      padding:6px;
+      vertical-align:top;
+    }
+
+    .constants-editor th{ background:#fafafa; text-align:left; font-weight:600; font-size:13px; }
+
+    .constants-editor textarea{
+      width:100%;
+      box-sizing:border-box;
+      font-family:var(--mono);
+      font-size:12px;
+      line-height:1.25;
+      padding:6px;
+      border:1px solid #ccc;
+      border-radius:4px;
+      overflow:hidden;
+      resize:vertical;
+      min-height:36px;
+      background:white;
+    }
+
+    .constants-editor input[type="text"]{
+      width:100%;
+      box-sizing:border-box;
+      padding:6px;
+      font-size:13px;
+      border:1px solid #ccc;
+      border-radius:4px;
+      background:white;
+    }
+
+    .constants-editor .actions button{
+      padding:6px 8px;
+      margin-right:6px;
+      margin-bottom:4px;
+      font-size:12px;
+      cursor:pointer;
+      border-radius:4px;
+      border:1px solid #bbb;
+      background:white;
+    }
+
+    /* small responsive */
+    @media (max-width:1100px){
+      .layout{ flex-direction:column; }
+      .left{ width:100%; grid-template-columns:1fr 1fr; }
+      .constants-editor{ width:100%; border-left:0; padding-left:0; margin-top:12px; }
+      .center svg{ width:100%; height:auto; }
+    }
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 42px;
+  height: 22px;
+  margin-top: 6px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider-round {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  background-color: #ccc;
+  transition: .3s;
+  border-radius: 22px;
+}
+
+.slider-round:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: .3s;
+  border-radius: 50%;
+}
+
+.switch input:checked + .slider-round {
+  background-color: #4CAF50;
+}
+
+.switch input:checked + .slider-round:before {
+  transform: translateX(20px);
+}

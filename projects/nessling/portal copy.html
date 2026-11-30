@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Créer un utilisateur 2</title>
+</head>
+<body>
+
+  <h1>Créer un nouvel utilisateur</h1>
+
+<form id="registerForm" method="POST" action="javascript:void(0);">
+    <label>Nom d'utilisateur :</label><br>
+    <input type="text" id="username" required><br><br>
+
+    <label>Mot de passe :</label><br>
+    <input type="password" id="password" required><br><br>
+
+    <button type="submit">Créer</button>
+  </form>
+
+  <pre id="result"></pre>
+
+  <script defer>
+const backendUrl = "https://arnaudlemascon.fr/api/auth/register";
+    // Mets ici l’URL de ton backend si tu le déploies ailleurs
+
+    document.getElementById("registerForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      try {
+        const res = await fetch(backendUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ username, password })
+        });
+
+        const data = await res.json();
+        document.getElementById("result").textContent = JSON.stringify(data, null, 2);
+        console.log("JS chargé");
+
+
+      } catch (err) {
+        document.getElementById("result").textContent = "Erreur : " + err;
+      }
+    });
+    
+  </script>
+
+</body>
+</html>

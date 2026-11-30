@@ -60,41 +60,9 @@
 <body>
 <div class="row">
     <div class="col-2"></div>
-    <div class="col-4 m-4">
-        <h2>Création de compte</h2>
-
-<form action="traitement.php" method="post" onsubmit="return validatePassword()">
-    <label for="username">Nom d'utilisateur :</label>
-    <input type="text" id="username" name="username" required><br>
-
-    <label for="password">Mot de passe :</label>
-    <input type="password" id="password" name="password" required oninput="validatePassword()">
-    <span id="lengthMessage"></span><br>
-    <span id="characterMessage"></span>
-    <label for="confirm_password">Confirmer le mot de passe :</label>
-    <input type="checkbox" onclick="togglePassword()"> Afficher le mot de passe<br>
-
-    <input type="password" id="confirm_password" name="confirm_password" required oninput="validatePassword()">
-    <span id="matchMessage"></span><br>
-
-    <input type="submit" value="Créer le compte">
-</form>
-</div>
-<div class="col-4 m-4">
-    <h2>Connexion :</h2>
-
-    <form method="post" action="connexion_traitement.php" class="col-4">
-        <label for="login-username">Nom d'utilisateur:</label>
-        <input type="text" id="login-username" name="login_username" required>
-
-        <label for="login-password">Mot de passe:</label>
-        <input type="password" id="login-password" name="login_password" required>
-
-        <button type="submit">Connexion</button>
-    </form>
-
-    <!-- Afficher les messages de traitement du formulaire ici -->
-    <?php include('connexion_traitement.php'); ?></div>
+    <div class="col-8 m-4">
+        <p>Les fonctions de création de compte et de connexion ne sont plus disponibles car aucune base de données n'est configurée.</p>
+    </div>
 </div>
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>

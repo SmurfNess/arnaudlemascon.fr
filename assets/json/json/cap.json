@@ -1,0 +1,17 @@
+[
+    {
+        "nom": "Pilotage/animation",
+        "niveau": 60,
+        "description": "Capacité à animer des réunions et à piloter des projets."
+    },
+    {
+        "nom": "Développement Web",
+        "niveau": 80,
+        "description": "Maitrise des technologies front-end et back-end."
+    },
+    {
+        "nom": "Gestion de projet",
+        "niveau": 40,
+        "description": "Planification et coordination des tâches et ressources."
+    }
+]

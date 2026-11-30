@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Compte utilisateur</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: auto; }
+    section { border: 1px solid #ccc; padding: 15px; margin-top: 20px; }
+    h2 { margin-top: 0; }
+    #profile { background: #f7f7f7; }
+  </style>
+</head>
+<body>
+
+<h1>Gestion du compte</h1>
+
+<!-- REGISTER -->
+<section>
+  <h2>Créer un compte</h2>
+  <form id="registerForm">
+    <label>Nom d'utilisateur :</label><br>
+    <input type="text" id="reg_username" required><br><br>
+
+    <label>Mot de passe :</label><br>
+    <input type="password" id="reg_password" required><br><br>
+
+    <button type="submit">Créer</button>
+  </form>
+  <pre id="registerResult"></pre>
+</section>
+
+<!-- LOGIN -->
+<section>
+  <h2>Connexion</h2>
+  <form id="loginForm">
+    <label>Nom d'utilisateur :</label><br>
+    <input type="text" id="login_username" required><br><br>
+
+    <label>Mot de passe :</label><br>
+    <input type="password" id="login_password" required><br><br>
+
+    <button type="submit">Se connecter</button>
+  </form>
+  <pre id="loginResult"></pre>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" style="display:none;">
+  <h2>Espace personnel</h2>
+
+  <p><strong>Nom du compte :</strong> <span id="me_username"></span></p>
+
+  <h3>Bibliothèques souscrites :</h3>
+  <ul id="subsList"></ul>
+
+  <button id="refreshBtn">Rafraîchir</button>
+</section>
+
+<script>
+const API = "https://arnaudlemascon.fr/api";
+
+// ----------------------
+// REGISTER
+// ----------------------
+document.getElementById("registerForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const username = document.getElementById("reg_username").value;
+  const password = document.getElementById("reg_password").value;
+
+  const res = await fetch(API + "/auth/register", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ username, password })
+  });
+
+  const data = await res.json();
+  document.getElementById("registerResult").textContent = JSON.stringify(data, null, 2);
+});
+
+// ----------------------
+// LOGIN
+// ----------------------
+document.getElementById("loginForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const username = document.getElementById("login_username").value;
+  const password = document.getElementById("login_password").value;
+
+  const res = await fetch(API + "/auth/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ username, password })
+  });
+
+  const data = await res.json();
+  document.getElementById("loginResult").textContent = JSON.stringify(data, null, 2);
+
+  if (data.token) {
+    localStorage.setItem("jwt", data.token);
+    loadProfile();
+  }
+});
+
+// ----------------------
+// LOAD PROFILE
+// ----------------------
+async function loadProfile() {
+  const token = localStorage.getItem("jwt");
+  if (!token) return;
+
+  // Afficher la section
+  document.getElementById("profile").style.display = "block";
+
+  // Récupérer /me
+  const meRes = await fetch(API + "/me", {
+    headers: { "Authorization": "Bearer " + token }
+  });
+  const me = await meRes.json();
+  document.getElementById("me_username").textContent = me.username;
+
+  // Récupérer les subscriptions
+  const subsRes = await fetch(API + "/me/subscriptions", {
+    headers: { "Authorization": "Bearer " + token }
+  });
+  const subs = await subsRes.json();
+
+  const list = document.getElementById("subsList");
+  list.innerHTML = "";
+
+  subs.forEach(s => {
+    const li = document.createElement("li");
+    li.textContent = s.name + " (id " + s.id + ")";
+    list.appendChild(li);
+  });
+}
+
+// Bouton refresh
+document.getElementById("refreshBtn").addEventListener("click", loadProfile);
+
+// Charger automatiquement si token déjà présent
+loadProfile();
+</script>
+
+</body>
+</html>
