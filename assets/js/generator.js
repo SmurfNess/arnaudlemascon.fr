@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const profilePicture = document.querySelector('.img-profile-picture');
     const jsonUrl = 'https://arnaudlemascon.fr/assets/json/data.json';
     const footerElement = document.getElementById("FOOTER");
-
+    
     let currentLanguage = localStorage.getItem("lang") || 'fr';
     let originalProfilePictureSrc = profilePicture ? profilePicture.src : '';
 
