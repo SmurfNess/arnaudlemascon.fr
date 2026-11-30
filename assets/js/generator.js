@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const introElement = document.getElementById('INTRO');
     const workingElement = document.getElementById('WORKING');
     const currentElement = document.getElementById("CURRENT");
-    const catElement = document.getElementById("CAT");
+    //const catElement = document.getElementById("CAT");
     const projectsElement = document.getElementById('PROJECTS');
     const successElement = document.getElementById("SUCCESS");
     const historyElement = document.getElementById("HISTORY");
@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const jsonUrl = 'https://arnaudlemascon.fr/assets/json/data.json';
     const footerElement = document.getElementById("FOOTER");
 
-    let currentLanguage = 'en'; // Langue par défaut
+    let currentLanguage = localStorage.getItem("lang") || 'fr';
     let originalProfilePictureSrc = profilePicture ? profilePicture.src : '';
 
 // Appliquer le thème "steam" par défaut
@@ -86,10 +86,10 @@ document.querySelectorAll('.theme-selector').forEach(item => {
     }
     // Fonction pour mettre à jour l'introduction
     function updateCardTitle(infoData) {
-        if (infoData['CAT']) {
-            catElement.textContent =
-                infoData['CAT'][currentLanguage] || infoData['CAT']['en'];
-        }
+        //if (infoData['CAT']) {
+        //    catElement.textContent =
+        //        infoData['CAT'][currentLanguage] || infoData['CAT']['en'];
+        //}
         if (infoData['SUCCESS']) {
             successElement.textContent =
                 infoData['SUCCESS'][currentLanguage] || infoData['SUCCESS']['en'];
@@ -184,92 +184,82 @@ document.querySelectorAll('.theme-selector').forEach(item => {
         });
     }
 
-    function updatePositions(positionsData) {
-        positionContainer.innerHTML = ''; // Réinitialiser le conteneur
+function updatePositions(positionsData) {
+    positionContainer.innerHTML = '';
 
-        // Trier les années dans l'ordre décroissant
-        const sortedYears = Object.keys(positionsData).sort().reverse();
-        let displayedCount = 0; // Compteur pour les cartes complètes
+    const sortedYears = Object.keys(positionsData).sort().reverse();
+    let displayedCount = 0;
+    let mostRecentPosition = null;
 
-        // Fonction pour calculer la durée
-        function calculateDuration(beginningDate, endingDate = null) {
-            const start = new Date(beginningDate);
+    // --- PARSEUR DE DATES FIABLE (dd/mm/yyyy) ---
+    function parseFR(dateStr) {
+        if (!dateStr) return null;
+        const [d, m, y] = dateStr.split('/');
+        return new Date(Number(y), Number(m) - 1, Number(d));
+    }
 
-            if (endingDate) {
-                // Si une date de fin est fournie, calcul standard
-                const end = new Date(endingDate);
+    // --- CALCUL DE DURÉE FIABLE ---
+    function calculateDuration(beginningDate, endingDate = null) {
+        const start = parseFR(beginningDate);
+        const end = endingDate ? parseFR(endingDate) : new Date();
 
-                const monthsDifference = (end.getFullYear() - start.getFullYear()) * 12 + (end.getMonth() - start.getMonth());
-                const daysInStartMonth = new Date(start.getFullYear(), start.getMonth() + 1, 0).getDate();
-                const extraMonths = end.getDate() >= start.getDate() ? 0 : -1;
+        if (!start || isNaN(start)) return "N/A";
+        if (!end || isNaN(end)) return "N/A";
 
-                const totalMonths = monthsDifference + extraMonths;
+        const monthsDifference =
+            (end.getFullYear() - start.getFullYear()) * 12 +
+            (end.getMonth() - start.getMonth());
 
-                const years = Math.floor(totalMonths / 12); // Nombre d'années complètes
-                const months = totalMonths % 12; // Nombre de mois restants
+        const extraMonths = end.getDate() >= start.getDate() ? 0 : -1;
+        const totalMonths = monthsDifference + extraMonths;
 
-                if (years > 0) {
-                    return `${years} an(s) ${months} mois`;
-                } else {
-                    return `${months} mois`;
-                }
-            } else {
-                // Si aucune date de fin n'est fournie, calcul avec années entamées
-                const now = new Date();
-                const monthsDifference = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth());
+        const years = Math.floor(totalMonths / 12);
+        const months = totalMonths % 12;
 
-                // Calcul des années entamées
-                const yearsEntamees = Math.ceil(monthsDifference / 12);
-                return `${yearsEntamees}`;
+        if (years > 0) return `${years} an(s) ${months} mois`;
+        return `${months} mois`;
+    }
+
+    sortedYears.forEach(year => {
+        positionsData[year].slice().reverse().forEach(item => {
+            const positionElement = document.createElement('div');
+            positionElement.classList.add('position-card');
+
+            if (!mostRecentPosition) {
+                mostRecentPosition = item;
             }
-        }
 
-        // Variable pour stocker la position la plus récente
-        let mostRecentPosition = null;
+            // --- GESTION DE LA DATE DE FIN ---
+            const rawEnding = item.ending;
 
-        // Parcourir les années triées
-        sortedYears.forEach(year => {
-            positionsData[year].slice().reverse().forEach(item => {
-                const positionElement = document.createElement('div');
-                positionElement.classList.add('position-card');
+            const endingForCalc =
+                (!rawEnding || rawEnding === "Present") ? null : rawEnding;
 
-                // Format de la durée
-                const beginningDate = item.beginning || 'N/A';
-                const endingDate = item.ending && item.ending !== 'Present' 
-                ? item.ending 
-                : currentLanguage === 'fr'
-                    ? 'maintenant'
-                    : currentLanguage === 'sp'
-                        ? 'hoy'
-                        : currentLanguage === 'en'
-                            ? 'now'
-                            : 'now'; // Valeur par défaut si `currentLanguage` n'est pas pris en charge
-            
-                let duration = calculateDuration(beginningDate, endingDate === 'Present' ? null : endingDate);
+            const endingForDisplay =
+                (!rawEnding || rawEnding === "Present")
+                    ? (currentLanguage === 'fr'
+                        ? 'maintenant'
+                        : currentLanguage === 'sp'
+                            ? 'hoy'
+                            : 'now')
+                    : rawEnding;
 
-                
+            const duration = calculateDuration(item.beginning, endingForCalc);
 
-                // Vérifier si c'est la position la plus récente
-                if (!mostRecentPosition) {
-                    mostRecentPosition = item; // Stocker la position la plus récente
-                }
-
-                if (displayedCount < 3) {
-                    // Carte complète pour les 3 entreprises les plus récentes
-                    const technologies = Object.values(item.techno[0]).flatMap(techArray =>
+            if (displayedCount < 2) {
+                const technologies = Object.values(item.techno[0])
+                    .flatMap(techArray =>
                         techArray.map(tech => `
                             <div class="container-tools">
                                 <img src="./assets/pictures/techno/${tech.logo}" alt="${tech.title}" class="card-img-tools">
                                 <div class="tooltip-text">
                                     <div class="tooltip-title">${tech.title}</div>
-                                    <div class="tooltip-description">Description example</div>
                                 </div>
                             </div>
-
                         `)
                     ).join('');
 
-                    positionElement.innerHTML = `
+                positionElement.innerHTML = `
                     <div class="card-content card-ent">
                         <div class="card-enterprise-asset row">
                             <div class="col-6 col-sm-4 card-enterprise first">
@@ -281,7 +271,9 @@ document.querySelectorAll('.theme-selector').forEach(item => {
                                 <div class="card-enterprise-position">
                                     ${item.position[currentLanguage] || item.position['en']}
                                 </div>
-                                <div class="card-enterprise-duration">${item.beginning} - ${endingDate}</div>
+                                <div class="card-enterprise-duration">
+                                    ${item.beginning} - ${endingForDisplay}
+                                </div>
                             </div>
                             <div class="col-0 col-sm-4 card-enterprise second">
                                 <img src="./assets/pictures/ent/${item.clientLogo}" alt="${item.client}">
@@ -299,51 +291,70 @@ document.querySelectorAll('.theme-selector').forEach(item => {
                         </div>
                     </div>
                 `;
-                
-                    displayedCount++;
-                } else {
-                    // Carte simplifiée pour les autres entreprises sous forme de container individuel
-                    positionElement.classList.add('position-container');
-                    positionElement.classList.add('card-entreprise-sup');
-                    positionElement.innerHTML = `
-                        <div class="position-details">
-                            <div class="position-info">
-                                <p class="position-text">
-                                    <strong>${item.position[currentLanguage] || item.position['en']}</strong> ${item.text[0].boss[currentLanguage]}
-                                    <strong>${item.enterprise}</strong> ${item.text[0].client[currentLanguage]} <strong>${item.client}</strong><br>
-                                    <strong>${duration}</strong>
-                                </p>
-                            </div>
-                            <div class="logos">
-                                <img src="./assets/pictures/ent/${item.enterpriseLogo}" alt="${item.enterprise}" class="logo">
-                                <img src="./assets/pictures/ent/${item.clientLogo}" alt="${item.client}" class="logo nomob">
-                            </div>
+
+                displayedCount++;
+            } else {
+                positionElement.classList.add('position-container', 'card-entreprise-sup');
+
+                positionElement.innerHTML = `
+                    <div class="position-details">
+                        <div class="position-info">
+                            <p class="position-text">
+                                <strong>${item.position[currentLanguage] || item.position['en']}</strong>
+                                ${item.text[0].boss[currentLanguage]}
+                                <strong>${item.enterprise}</strong>
+                                ${item.text[0].client[currentLanguage]}
+                                <strong>${item.client}</strong><br>
+                                <strong class="duration">${duration}</strong>
+                            </p>
                         </div>
-                    `;
-                }
+                        <div class="logos">
+                            <img src="./assets/pictures/ent/${item.enterpriseLogo}" alt="${item.enterprise}" class="logo">
+                            <img src="./assets/pictures/ent/${item.clientLogo}" alt="${item.client}" class="logo nomob">
+                        </div>
+                    </div>
+                `;
+            }
 
-                positionContainer.appendChild(positionElement);
-            });
+            positionContainer.appendChild(positionElement);
         });
+    });
 
-        // Calculer la durée pour la position la plus récente
-        if (mostRecentPosition) {
-            const currentDuration = calculateDuration(
-                mostRecentPosition.beginning,
-                mostRecentPosition.ending || null
-            );
-            currentElement.innerHTML = `
-                ${currentDuration}
-            `;
+// Calculer la durée pour la position la plus récente
+if (mostRecentPosition) {
 
-            const currentEntDiv = document.getElementById('CURRENTENT');
-            const CurrentEnt = mostRecentPosition.enterprise
-            currentEntDiv.innerHTML = `
-            ${mostRecentPosition.text[0].current[currentLanguage]} ${CurrentEnt}
-        `;
-        
-        }
+    // startingCap = "dd/mm/yyyy"
+    const [sd, sm, sy] = mostRecentPosition.startingCap.split('/');
+    const start = new Date(sy, sm - 1, sd);
+
+    let end;
+
+    if (mostRecentPosition.ending && mostRecentPosition.ending !== "Present") {
+        const [ed, em, ey] = mostRecentPosition.ending.split('/');
+        end = new Date(ey, em - 1, ed);
+    } else {
+        end = new Date();
     }
+
+    let years = end.getFullYear() - start.getFullYear();
+
+    if (
+        end.getMonth() < start.getMonth() ||
+        (end.getMonth() === start.getMonth() && end.getDate() < start.getDate())
+    ) {
+        years--;
+    }
+
+    currentElement.textContent = years;
+
+    const currentEntDiv = document.getElementById('CURRENTENT');
+    currentEntDiv.textContent =
+        `${mostRecentPosition.text[0].current[currentLanguage]} ${mostRecentPosition.enterprise}`;
+}
+
+
+}
+
 
     function updateProjects(projectsData) {
         projectsElement.innerHTML = ''; // Réinitialiser le conteneur
@@ -376,6 +387,24 @@ document.querySelectorAll('.theme-selector').forEach(item => {
         }
     }
 
+function updateCareerYears(startingWork) {
+    const [d, m, y] = startingWork.split('/');
+    const start = new Date(y, m - 1, d);
+    const now = new Date();
+
+    let years = now.getFullYear() - start.getFullYear();
+
+    if (
+        now.getMonth() < start.getMonth() ||
+        (now.getMonth() === start.getMonth() && now.getDate() < start.getDate())
+    ) {
+        years--;
+    }
+    document.querySelector('.carriere-number').textContent = years;
+}
+
+
+
     function updateCertif(certifData) {
         const elements = [certifListElement, certifListElementMob];
         
@@ -391,8 +420,7 @@ document.querySelectorAll('.theme-selector').forEach(item => {
                             <img src="./assets/pictures/cert/${item.picture}" alt="${item.name}"
                                 class="card-img-skill-cert ${item.status}">
                             <div class="tooltip-text">
-                                <div class="tooltip-title">${item.name}</div>
-                                <div class="tooltip-description">${item.description}</div>
+                                <div class="tooltip-title">${item.name[currentLanguage]}</div>
                                 <div class="tooltip-grade">${item.grade}</div>
                                 <div class="tooltip-year">${item.year}</div>
                             </div>
@@ -402,6 +430,27 @@ document.querySelectorAll('.theme-selector').forEach(item => {
                     elements.forEach(element => {
                         element.innerHTML += certifHTML; // Ajouter le contenu
                     });
+                });
+            }
+        }
+    }
+
+    function updateLanguages(langData) {
+        languagesElement.innerHTML = ''; // Réinitialiser le conteneur
+
+        for (const key in langData) {
+            if (langData.hasOwnProperty(key)) {
+                langData[key].forEach(item => {
+                    // Ajouter le contenu sans remplacer ce qui existe déjà
+                    diplomasListElement.innerHTML += `
+                            <div class="container-achievement">
+                                <img src="./assets/pictures/lang/${item.icon}" alt="achievement" class="card-img-skill-cert">
+                                <div class="tooltip-text">
+                                    <div class="tooltip-title">${item.description[currentLanguage] || item.description['en']}</div>
+                                    <div class="tooltip-description">${item.level[currentLanguage] || item.level['en']}</div>
+                                </div>
+                            </div>
+                        `;
                 });
             }
         }
@@ -416,7 +465,7 @@ document.querySelectorAll('.theme-selector').forEach(item => {
                     // Ajouter le contenu sans remplacer ce qui existe déjà
                     diplomasListElement.innerHTML += `
                             <div class="container-diplomas">
-                                <img src="./assets/pictures/cert/diplomas.png" alt="diplomas" class="card-img-skill-cert">
+                                <img src="./assets/pictures/cert/diplomas.webp" alt="diplomas" class="card-img-skill-cert">
                                 <div class="card-diploma-title"> ${item.name} - ${item.year}</div>
                                 <div class="tooltip-text">
                                     <div class="tooltip-title">${item.description[currentLanguage] || item.description['en']}</div>
@@ -438,7 +487,7 @@ document.querySelectorAll('.theme-selector').forEach(item => {
                     // Ajouter le contenu sans remplacer ce qui existe déjà
                     diplomasListElementMob.innerHTML += `
                             <div class="container-diplomasMob">
-                                <img src="./assets/pictures/cert/diplomas.png" alt="diplomas" class="card-img-skill-cert">
+                                <img src="./assets/pictures/cert/diplomas.webp" alt="diplomas" class="card-img-skill-cert">
                                 <div class="card-diploma-title"> ${item.name}</div>
                                 <div class="tooltip-text">
                                     <div class="tooltip-title">${item.description[currentLanguage] || item.description['en']}</div>
@@ -476,6 +525,7 @@ document.querySelectorAll('.theme-selector').forEach(item => {
         const certifData = data.CERTIF[0];
         const diplomasData = data.DIPLOMAS[0];
         const footerData = data.INFO[0];
+        const langData = data.LANGUAGES[0];
         
         updateIntro(infoData);
         updateMenu(menuData);
@@ -488,29 +538,31 @@ document.querySelectorAll('.theme-selector').forEach(item => {
         updateCertif(certifData);
         updateCardTitle(infoData);
         updateFooter(footerData);
+        updateLanguages(langData)
+        updateCareerYears(data.CAPGEMINI[0].INFO.startingWork);
         console.log(data);
     }
 
     // Gestion du changement de langue via les boutons radio
     const languageRadios = document.querySelectorAll('input[name="language"]');
     languageRadios.forEach(radio => {
-        radio.addEventListener('change', function () {
-            switch (this.value) {
-                case 'fr':
-                    currentLanguage = 'fr';
-                    break;
-                case 'es':
-                    currentLanguage = 'sp';
-                    break;
-                case 'gb':
-                    currentLanguage = 'en';
-                    break;
-                default:
-                    currentLanguage = 'en';
-            }
-            // Recharger le contenu avec la nouvelle langue
-            loadData().then(updateContent).catch(console.error);
-        });
+    radio.addEventListener('change', function () {
+        switch (this.value) {
+            case 'fr':
+                currentLanguage = 'fr';
+                break;
+            case 'es':
+                currentLanguage = 'sp';
+                break;
+            case 'gb':
+                currentLanguage = 'en';
+                break;
+        }
+
+        localStorage.setItem("lang", currentLanguage);
+
+        loadData().then(updateContent);
+    });
     });
 
     // Charger les données au chargement de la page

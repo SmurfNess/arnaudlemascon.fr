@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Writting Spell based on the work of GorillaOfDestiny</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="./ws.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<div class="reference"><h1>Writting Spell based on the work of GorillaOfDestiny</h1>
+  <a href="https://www.youtube.com/@GorillaOfDestiny">GorillaOfDestiny's youtube channel</a><br>
+  <a href="https://www.gorillaofdestiny.com/books-and-compendiums">GorillaOfDestiny website</a>
+</div>
+<br>
+<div class="controls">
+  <button id="bwMode">Noir & Blanc</button>
+  <button id="colorMode">Couleurs</button>
+  <br><br>
+  <div class="export-import">
+  <button id="exportConfig">Exporter configuration</button>
+  <input type="file" id="importConfig" accept="application/json" style="display:none;">
+  <button id="importButton">Importer configuration</button>
+</div>
+
+</div>
+
+
+<div class="layout">
+
+  <!-- Colonne 1 : Sliders -->
+  <div class="left" id="slidersColumn">
+
+<div class="slider-block">
+  <label for="level" id="label-level">1 : Level</label>
+  <input id="level" type="range" min="0" max="9" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="levelValue"></span></div>
+  <div class="meta">Index : <span id="levelIndex"></span></div>
+  <div class="meta">Binaire : <span id="levelBinary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="level">
+    <span class="slider-round"></span>
+  </label>
+</div>
+    
+<div class="slider-block">
+  <label for="slider7" id="label-slider7">7 : School</label>
+  <input id="slider7" type="range" min="0" max="4" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="slider7Value"></span></div>
+  <div class="meta">Index : <span id="slider7Index"></span></div>
+  <div class="meta">Binaire : <span id="slider7Binary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="slider7">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="forms" id="label-forms">2 : Forms</label>
+  <input id="forms" type="range" min="0" max="26" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="formsValue"></span></div>
+  <div class="meta">Index : <span id="formsIndex"></span></div>
+  <div class="meta">Binaire : <span id="formsBinary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="forms">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="damageType" id="label-damageType">3 : Damage Type</label>
+  <input id="damageType" type="range" min="0" max="17" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="damageTypeValue"></span></div>
+  <div class="meta">Index : <span id="damageTypeIndex"></span></div>
+  <div class="meta">Binaire : <span id="damageTypeBinary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="damageType">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="reach" id="label-reach">4 : Reach</label>
+  <input id="reach" type="range" min="0" max="18" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="reachValue"></span></div>
+  <div class="meta">Index : <span id="reachIndex"></span></div>
+  <div class="meta">Binaire : <span id="reachBinary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="reach">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="duration" id="label-duration">5 : Duration</label>
+  <input id="duration" type="range" min="0" max="19" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="durationValue"></span></div>
+  <div class="meta">Index : <span id="durationIndex"></span></div>
+  <div class="meta">Binaire : <span id="durationBinary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="duration">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="ritual" id="label-ritual">6 : Ritual</label>
+  <input id="ritual" type="range" min="0" max="1" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="ritualValue"></span></div>
+  <div class="meta">Index : <span id="ritualIndex"></span></div>
+  <div class="meta">Binaire : <span id="ritualBinary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="ritual">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="slider8" id="label-slider8">8 : Concentration</label>
+  <input id="slider8" type="range" min="0" max="1" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="slider8Value"></span></div>
+  <div class="meta">Index : <span id="slider8Index"></span></div>
+  <div class="meta">Binaire : <span id="slider8Binary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="slider8">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="slider9" id="label-slider9">9 : Longueur du nom</label>
+  <input id="slider9" type="range" min="3" max="37" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="slider9Value"></span></div>
+  <div class="meta">Index : <span id="slider9Index"></span></div>
+  <div class="meta">Binaire : <span id="slider9Binary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="slider9">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+<div class="slider-block">
+  <label for="slider10" id="label-slider10">10 : Slider 10</label>
+  <input id="slider10" type="range" min="0" max="4" value="0" step="1">
+  <div class="meta">Valeur : <span class="value" id="slider10Value"></span></div>
+  <div class="meta">Index : <span id="slider10Index"></span></div>
+  <div class="meta">Binaire : <span id="slider10Binary"></span></div>
+  <label class="switch">
+    <input type="checkbox" class="invert-flag" data-slider="slider10">
+    <span class="slider-round"></span>
+  </label>
+</div>
+
+
+
+  </div>
+
+  <!-- Colonne 2 : SVG -->
+  <div class="center">
+<svg id="kGraph" width="500" height="500" viewBox="0 0 500 500" aria-label="Graphe interactif"></svg>
+</div>
+
+  <!-- Colonne 3 : Éditeur des constantes -->
+  <div class="constants-editor">
+    <h2>Éditeur des constantes</h2>
+    <table>
+        <colgroup>
+          <col style="width: 15%;">   <!-- Nom du slider -->
+          <col style="width: 65%;">   <!-- Valeurs (plus large) -->
+          <col style="width: 5%;">   <!-- Count -->
+          <col style="width: 15%;">   <!-- Actions -->
+         </colgroup>
+      <thead>
+        <tr>
+          <th>Nom du slider</th>
+          <th>Valeurs (séparées par des virgules)</th>
+          <th>Count</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="constantsTableBody"></tbody>
+    </table>
+  </div>
+  <h2>Positions des points</h2>
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>X</th>
+      <th>Y</th>
+    </tr>
+  </thead>
+  <tbody id="pointsTableBody"></tbody>
+</table>
+
+
+</div>
+</body>
+<script src="./ws.js"></script>
+
+</html>

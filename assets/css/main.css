@@ -34,53 +34,16 @@
     --font-2:'Montserrat', sans-serif;
 }
 
-/* Thème Cosy */
-.cosy {
-    /* color */
-    --color-bkg-t1: #44995800;
-    --color-bkg-t2: #bed3c300;
-    --color-bkg-t3-white: rgba(250, 163, 243, 0);
-    --color-bkg-t1-prim: rgba(233, 218, 151, 0);
-    --color-bkg-t2-prim: rgba(121, 197, 159, 0);
-    --color-bkg-primary: rgba(230, 123, 164, 0);
-    --color-bkg-black: rgb(240, 137, 137);
-    --color-bkg-tooltip: rgba(172, 83, 160, 0.25);
-    --color-bkg-menu: salmon;
-
-    --blur : 0px;
-
-    --color-ft-white: white;
-    --color-ft-light: rgb(179, 107, 155);
-    --color-ft-dark: rgb(146, 0, 127);
-    --color-ft-primary: rgb(211, 86, 155);
-    --color-ft-logo:pink;
-
-    --color-bkg-cosy :  rgb(211, 86, 155);
-}
-
-
-
-.parallax-container {
-    position: absolute;
-    height: 180vh;
-    width: 100%;
-    perspective: 1000px;
-    overflow: hidden;
-    z-index: -1;
-    background-color: white;
-}
-.layer {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: transform 0.1s ease-out;
-}
-
 /**************************************************/
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+  strong {
+    white-space: nowrap;
+  }
 
 .body{
     font-family: var(--font-1);
@@ -207,24 +170,6 @@ form {
     }
 }
 
-/* Animation du gradient */
-@keyframes gradient-animation {
-    0% {
-        background-position: 50% 0%;
-    }
-    25% {
-        background-position: 100% 50%;
-    }
-    50% {
-        background-position: 50% 100%;
-    }
-    75% {
-        background-position: 0% 50%;
-    }
-    100% {
-        background-position: 50% 0%;
-    }
-}
 
 .end {
     position: absolute;
@@ -301,7 +246,6 @@ form {
 
 .image-radio img {
     border: 2px solid transparent;
-    /* Bordure par défaut */
     border-radius: 5px;
     transition: border-color 0.3s;
 }
@@ -327,6 +271,11 @@ form {
     display: flex;
     align-items: center;
     gap: 10px;
+}
+
+.container-location img{
+    max-height: 12px;
+    max-width: 20px;
 }
 
 .container-carriere {
@@ -387,7 +336,7 @@ form {
     left: 50%;
     transform: translate(-50%, -50%);
     /* Centre parfaitement le numéro */
-    font-size: 1.2rem;
+    font-size: 1rem;
     /* Taille du texte */
     color: white;
     font-weight: bold;
@@ -407,6 +356,33 @@ form {
     justify-content: center;
     align-items: center;
 }
+
+.profile-picture::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(45deg, black, white);
+    -webkit-mask: linear-gradient(white 0 0) content-box, linear-gradient(white 0 0);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+    animation: spin 1s linear infinite;
+}
+
+/* Animation pour faire tourner la bordure */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
 
 .img-profile-picture {
     width: auto;
@@ -629,7 +605,8 @@ position: relative;
 
 .first img {
     object-fit: cover;
-    height: 100%;
+    height: auto;
+    width: 190px;
     border-radius: var(--rds-sm);
 }
 
@@ -640,7 +617,8 @@ position: relative;
 
 .second img {
     object-fit: cover;
-    height: 100%;
+    height: auto;
+    width: 190px;
     border-radius: var(--rds-sm);
 }
 
@@ -663,7 +641,8 @@ position: relative;
 /* -----------------------------------------------------------------------------------------------  Projects */
 
 .card-project-asset img{
-    max-width: 500px;
+    height: 70px;
+    width: auto;
 }
 .card-project-name{
     font-weight: 500;
@@ -696,13 +675,17 @@ position: relative;
 }
 
 #CSS {
-    background-color:chocolate;
+    background-color:#E44D26;
 }
 #HTML {
-    background-color:dodgerblue;
+    background-color:#264DE4;
 }
 #JS {
-    background-color: goldenrod;
+    background-color: #F7DF1E;
+    color: black;
+}
+#NODEJS {
+    background-color:#539E43;
 }
 /* -----------------------------------------------------------------------------------------------  contact */
 
@@ -819,11 +802,6 @@ footer a {
     font-weight: bold;
 }
 
-#FOOTER{
-    padding: 10px;
-
-}
-
 .container-footer svg{
     position: relative;
     transform: scale(1);
@@ -915,10 +893,7 @@ footer a {
     grid-template-columns: repeat(5, 1fr);
 }
 
-/* -----------------------------------------------------------------------------------------------  network */
 
-
-/* --- en validation ----*/
 .position-card .position-container {
     display: flex;
     flex-direction: column;
@@ -955,6 +930,11 @@ footer a {
     max-height: 40px;
 }
 
+.logo{
+    width: 100%;
+    height: auto;
+}
+
 .position-card .position-text {
     font-size: 14px;
     line-height: 1.5;
@@ -970,6 +950,9 @@ footer a {
     color: var(--color-ft-white);
 }
 
+.duration{
+    text-transform: lowercase;
+}
 
 /************************************************************************************************/
 
@@ -996,8 +979,18 @@ footer a {
         min-width: 100px;
     }
 
+    .first img {
+    object-fit: cover;
+    height: auto;
+    width: 150px;
+    border-radius: var(--rds-sm);
+}
+
     .container-information, .container-character {
         padding: 0px 25px;
+        width: 350px;
+        height: 60px;
+        margin-bottom: 75px;
     }
 
     .card-grid {
@@ -1008,10 +1001,6 @@ footer a {
         gap: 10px;
     }
 
-    .card-img-achievement {
-        height: 48px;
-        width: 48px;
-    }
 
     .second{
         display: none;

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+    <link href="./assets/css/cv.css?v=1.3" rel="stylesheet" type="text/css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="/assets/svg/logo.svg">
+    <link rel="shortcut icon" href="data:," />
+
+</head>
+
+<body>
+    <div class="page1-container">
+<div class="container-lang">
+    <label class="image-radio">
+        <input type="radio" name="language" value="fr">
+        <span class="fr"></span>
+    </label>
+    <br>
+    <label class="image-radio">
+        <input type="radio" name="language" value="en">
+        <span class="en"></span>
+    </label>
+    <br>
+    <label class="image-radio">
+        <input type="radio" name="language" value="es">
+        <span class="colombia"></span>
+    </label>
+     
+    <br>
+    <div onclick="window.print()">
+        <img src="./assets/pictures/icons/printer.png">
+    </div>
+</div>
+
+    <div class="row">
+        <div class="col-1">
+            <img class="logo" src="./assets/pictures/cv/portrait.webp" alt="">
+        </div>
+        <div class="col-11">
+            <div class="head-container">
+                <div id="TRG">XXX</div>
+                <div id="EXPERIENCE">X aNNeeS D'eXPeRieNCeS</div>
+                <div id="XPPRO" style="display: none;">dont X AnNeEs en tant qu'artiste</div>
+                <div id="WORDS">et 1 et 2 et 3</div>
+                <div id="DISPONIBILITY" style="display: none;"></div>
+                <div id="Information de contact">arnaud.lemascon.pro@gmail.com</div>
+            </div>
+        </div>
+    </div>
+    <div class="separator"></div>
+    <div class="row">
+        <div class="col-12">
+            <div class="category-title left" id="T-SKILLS">skill</div>
+            <div id="SKILLS"></div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-7">
+            <div class="category-title left" id="T-SOFTSKILLS">softskill</div>
+            <div id="SOFTSKILLS">AAA</div>
+        </div>
+        <div class="col-5">
+            <div class="category-title right" id="T-LANGUAGES">langues</div>
+            <div id="LANGUAGES">BBB</div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-7">
+            <div class="category-title left" id="T-DIPLOMAS">diplomes</div>
+            <div id="DIPLOMASLIST"></div>
+        </div>
+        <div class="col-5">
+            <div class="category-title right" id="T-CERTIF">certification</div>
+            <ul id="CERTIFLIST"></ul>
+        </div>
+    </div>
+    <div class="row">
+        <div id="BESTPOSITION">aze2</div>
+    </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="row">
+                <div class="col-8 d-flex align-items-center">
+                    <div class="category-title left" id="T-POSITIONS">aze3</div>
+                </div>
+                <div class="col-4">
+                </div>
+            </div>
+            <div id="POSITIONS">aze1</div>
+        </div>
+    </div>
+
+
+        <div class="row" >
+        <div class="col-12">
+            <div class="row">
+                <div class="col-8 d-flex align-items-center">
+                    <div class="category-title left" id="SIDEPROJECT">Side Projects</div>
+                </div>
+                <div class="col-4">
+                </div>
+                <div class="col-1">
+
+                </div>
+                <div class="col-8">
+                    <ul>
+                        <li><strong class="darkfocus">Page web personnelle </strong>En arrivant sur ma mission à la sncf, je ne maitrisais pas mon contexte de travail (infrastructure).<br>J'ai donc entrepris de (re)découvrir ces éléments (hébergement, apache, linux, baseSQL, json, cloudflare, SSL) sur mon temps libre. <a href="https://arnaudlemascon.fr">arnaudlemascon.fr</a></li>
+                        <li><strong class="darkfocus">Génération de CV Capgemini </strong>CV généré en HTML depuis un json pour conservé la mise en page et éviter de perdre du temps à remettre en forme un powerpoint</li>
+                        <li><strong class="darkfocus">Planning projet automatisé </strong>EXCEL - Création d'un modèle pour simplifier la préparation de planning projet, en respectant les jours ouvrés, avec vue gantt minimaliste<br>Dans le cadre de la réponse aux appels d'offre chez e.SNCF il fallait proposer un planning avec des dates en jours ouvrées en prenant en compte les étapes du projets et leur durées, les différents environnements. Après avoir fait l'exercice plusieurs fois, j'ai conçu un modèle qui génére automatiquement le planning en fonction des entrées saisies.</li>
+                        <li><strong class="darkfocus">Automatisation du fichier de travail du projet </strong>EXCEL - nous travaillons sur un fichier comprenant plusieurs onglets, dans lesquels les informations pouvait être amenée à évoluer mais la mise a jour devait être manuelle.<br>Récupérant cette tâche, j'ai commencé à préparer un modèle comprenant une matrice générant dynamiquement les onglets avec les informations souhaitées. le travail de maintenance ne demande plus la mise a jour que d'un onglet.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <script src="assets/js/cv.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
