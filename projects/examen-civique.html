@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Entraînement indicatif à l'examen civique : parcours CSP, carte de résident et naturalisation.">
+    <title>Entraînement à l'examen civique | arnaudlemascon.fr</title>
+    <link rel="stylesheet" href="../assets/css/civique.css">
+    <script src="../assets/js/civique.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index-fr.html">arnaudlemascon.fr</a>
+        <a class="back-link" href="../index-fr.html">Retour au site</a>
+    </header>
+
+    <main class="page-shell">
+        <section class="intro" aria-labelledby="page-title">
+            <p class="eyebrow">Outil gratuit de préparation</p>
+            <h1 id="page-title">S’entraîner à l’examen civique</h1>
+            <p class="lead">Choisissez le parcours visé. Les questions de connaissances publiées diffèrent selon la démarche ; les mises en situation de l’examen officiel ne sont pas publiées.</p>
+        </section>
+
+        <section id="setup-view" class="panel" aria-labelledby="setup-title">
+            <h2 id="setup-title">Choisir un parcours</h2>
+            <div class="path-grid">
+                <article class="path-card">
+                    <h3>Carte de séjour pluriannuelle</h3>
+                    <p>Parcours CSP : questions de connaissances officielles publiées pour ce niveau.</p>
+                    <button class="button button-primary start-button" type="button" data-path="csp">Préparer le parcours CSP</button>
+                </article>
+                <article class="path-card">
+                    <h3>Carte de résident</h3>
+                    <p>Parcours CR : banque de connaissances distincte ; une réussite CR vaut aussi pour une demande CSP.</p>
+                    <button class="button button-primary start-button" type="button" data-path="cr">Préparer le parcours CR</button>
+                </article>
+                <article class="path-card">
+                    <h3>Naturalisation</h3>
+                    <p>Parcours avec mention naturalisation et banque séparée. Les réponses jointes sont des suggestions pédagogiques non officielles.</p>
+                    <button class="button button-primary start-button" type="button" data-path="naturalisation">Préparer le parcours naturalisation</button>
+                </article>
+            </div>
+
+            <div class="exam-facts">
+                <h3>Repères de l’examen officiel</h3>
+                <ul>
+                    <li>40 questions à choix multiple, en français : 28 questions de connaissances et 12 mises en situation.</li>
+                    <li>Une seule réponse correcte parmi quatre choix ; durée maximale de 45 minutes.</li>
+                    <li>Seuil de réussite indiqué par le ministère : 32 bonnes réponses sur 40 (80 %).</li>
+                </ul>
+                <p>La préparation officielle peut se faire gratuitement avec le programme, les fiches et les listes de questions publiés par le ministère. Les sources officielles consultées ne prescrivent pas un cursus de plusieurs années de collège ni une durée fixe de préparation.</p>
+                <p><strong>CSP / carte de résident :</strong> à compter du 1<sup>er</sup> janvier 2026, le ministère vise les personnes étrangères majeures signataires du CIR qui demandent pour la première fois l’un de ces titres. Des exceptions existent, notamment pour les bénéficiaires d’une protection internationale et certains ressortissants couverts par des accords bilatéraux. L’attestation n’est pas demandée pour le renouvellement d’une carte déjà obtenue. Vérifiez votre situation auprès des autorités compétentes.</p>
+                <p>L’examen peut être repassé autant de fois que nécessaire ; l’attestation de réussite n’a pas de durée de validité. Une attestation de réussite mention CR vaut également pour une demande CSP. L’inscription au véritable examen se fait auprès des organismes agréés, pas sur ce site.</p>
+                <p><strong>Naturalisation :</strong> Service-Public indique que l’examen est requis pour l’acquisition de la nationalité par décret (naturalisation ou réintégration), mais pas pour les procédures par déclaration (mariage, ascendant ou frère/sœur). Un aménagement est possible si nécessaire ; la durée ne peut dépasser 45 minutes sauf aménagement médical accordé. Une dispense n’est prévue que si l’état de santé rend impossible l’évaluation, sur certificat médical. Ce simulateur ne gère pas les aménagements d’épreuve. Vérifiez les règles de votre dossier auprès du service instructeur.</p>
+                <p>La reprise est enregistrée uniquement dans le stockage local de ce navigateur et supprimée à la fin ou à l’abandon de l’entraînement ; les réponses ne sont pas envoyées au serveur.</p>
+            </div>
+
+            <div id="resume-box" class="resume-box" hidden>
+                <p id="resume-message"></p>
+                <div class="button-row">
+                    <button id="resume-button" class="button button-primary" type="button">Reprendre l’entraînement</button>
+                    <button id="discard-button" class="button button-secondary" type="button">Effacer la reprise</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="exam-view" class="panel exam-panel" aria-labelledby="exam-title" hidden>
+            <div class="exam-topline">
+                <div>
+                    <p id="exam-path-label" class="eyebrow"></p>
+                    <h2 id="exam-title">Question</h2>
+                </div>
+                <div class="timer-wrap">
+                    <span class="timer-caption">Temps restant</span>
+                    <span id="timer" class="timer" role="timer">45:00</span>
+                </div>
+            </div>
+
+            <div class="progress-row">
+                <label id="progress-label" for="exam-progress">Question 1 sur 40</label>
+                <progress id="exam-progress" value="1" max="40">1 sur 40</progress>
+            </div>
+            <p id="question-kind" class="question-kind"></p>
+            <h3 id="question-text" class="question-text" tabindex="-1"></h3>
+            <p id="question-theme" class="question-theme"></p>
+
+            <div id="knowledge-answer" class="answer-area" hidden>
+                <label for="written-answer">Votre réponse</label>
+                <textarea id="written-answer" rows="3" autocomplete="off"></textarea>
+                <div class="answer-tools">
+                    <button id="reveal-answer" class="button button-secondary" type="button">Afficher la suggestion de réponse</button>
+                    <p id="answer-source-note" class="small-note"></p>
+                </div>
+                <div id="suggested-answer" class="feedback-box" hidden></div>
+                <fieldset class="self-grade">
+                    <legend>Après comparaison, comment évaluez-vous votre réponse ?</legend>
+                    <button class="button grade-button" type="button" data-grade="correct">Je l’avais juste</button>
+                    <button class="button grade-button" type="button" data-grade="incorrect">À revoir / incorrecte</button>
+                    <span id="grade-status" class="grade-status" aria-live="polite"></span>
+                </fieldset>
+            </div>
+
+            <div id="scenario-answer" class="answer-area" hidden>
+                <fieldset>
+                    <legend class="visually-hidden">Choisissez une réponse</legend>
+                    <div id="scenario-options" class="option-list"></div>
+                </fieldset>
+                <button id="check-scenario" class="button button-secondary" type="button">Vérifier ma réponse</button>
+                <div id="scenario-feedback" class="feedback-box" aria-live="polite" hidden></div>
+            </div>
+
+            <div class="exam-actions">
+                <button id="previous-button" class="button button-secondary" type="button">Précédente</button>
+                <span id="save-status" class="save-status" aria-live="polite">Reprise enregistrée sur cet appareil.</span>
+                <button id="next-button" class="button button-primary" type="button">Suivante</button>
+            </div>
+            <div class="exam-footer">
+                <button id="finish-button" class="text-button" type="button">Terminer et afficher le résultat</button>
+                <button id="abandon-button" class="text-button text-danger" type="button">Abandonner et effacer</button>
+            </div>
+        </section>
+
+        <section id="result-view" class="panel" aria-labelledby="result-title" hidden>
+            <p class="eyebrow">Fin de l’entraînement</p>
+            <h2 id="result-title" tabindex="-1">Votre résultat indicatif</h2>
+            <p id="result-summary" class="result-summary"></p>
+            <p id="result-caveat" class="small-note"></p>
+            <div class="result-actions">
+                <button id="export-button" class="button button-primary" type="button">Télécharger le résultat (.txt)</button>
+                <button id="restart-button" class="button button-secondary" type="button">Recommencer un entraînement</button>
+            </div>
+            <h3>À revoir</h3>
+            <ol id="review-list" class="review-list"></ol>
+            <p id="all-correct" class="success-note" hidden>Aucune réponse incorrecte ou non évaluée. Continuez à réviser les ressources officielles.</p>
+        </section>
+
+        <aside class="sources panel" aria-labelledby="sources-title">
+            <h2 id="sources-title">Sources et limites</h2>
+            <ul>
+                <li><a href="https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/" target="_blank" rel="noopener noreferrer">Ministère de l’Intérieur — informations générales sur l’examen civique</a> : format, durée, seuil, dispenses et procédures.</li>
+                <li><a href="https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-csp/" target="_blank" rel="noopener noreferrer">Questions de connaissances publiées — parcours CSP</a>.</li>
+                <li><a href="https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-cr/" target="_blank" rel="noopener noreferrer">Questions de connaissances publiées — parcours CR</a>.</li>
+                <li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F39426" target="_blank" rel="noopener noreferrer">Service-Public — examen civique pour la naturalisation</a> : procédures concernées, aménagements, dispenses et inscription (page vérifiée le 16 juillet 2026).</li>
+                <li><a href="https://www.immigration.interieur.gouv.fr/Integration-et-Acces-a-la-nationalite/La-nationalite-francaise/Les-procedures-d-acces-a-la-nationalite-francaise" target="_blank" rel="noopener noreferrer">Ministère de l’Intérieur — procédures d’accès à la nationalité</a> : la page générale de l’examen renvoie à cette ressource pour la mention naturalisation.</li>
+                <li><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052381620" target="_blank" rel="noopener noreferrer">Arrêté du 10 octobre 2025</a> relatif au programme, aux épreuves et aux modalités d’organisation.</li>
+                <li><a href="https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/" target="_blank" rel="noopener noreferrer">Fiches officielles de formation civique</a> pour réviser les cinq thématiques.</li>
+                <li><a href="https://leqcmcivique.fr" target="_blank" rel="noopener noreferrer">leqcmcivique.fr</a> est cité dans le fichier fourni comme auteur des réponses suggérées ; le fichier indique la Licence Ouverte 2.0 Etalab.</li>
+            </ul>
+            <p>Pour les parcours CSP et CR, le ministère publie les énoncés des questions de connaissances, mais pas les quatre choix ni leur bonne réponse ; les 12 mises en situation ne sont pas rendues publiques. Les 20 mises en situation de ce site sont des exercices originaux, pas des questions officielles.</p>
+            <p>Le fichier naturalisation fourni contient 258 questions, chacune accompagnée d’une ou plusieurs réponses suggérées. Ses métadonnées attribuent les questions au ministère et ces suggestions à leqcmcivique.fr. Ce sont des réponses pédagogiques indépendantes, pas un corrigé officiel, et elles n’ont pas été vérifiées par l’administration. Le fichier ne fournit ni identifiant de jeu de données data.gouv.fr ni URL d’API : il est importé comme JSON statique, sans actualisation en direct.</p>
+            <p>Le score est donc une auto-évaluation pédagogique, pas un résultat officiel ni une garantie de réussite.</p>
+            <p>Le format de cette simulation n’est pas le QCM officiel : les questions CSP/CR sont saisies puis auto-évaluées, tandis que les mises en situation originales sont corrigées automatiquement. Pour la naturalisation, les suggestions de réponses proviennent du fichier fourni et ne sont pas officielles. Vérifiez les conditions de votre démarche auprès des sources officielles.</p>
+        </aside>
+    </main>
+</body>
+</html>
