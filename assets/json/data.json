@@ -1271,6 +1271,23 @@
                         "sp": "escritura de hechizos"
                     }
                 }
+            ],
+            "ExamenCivique": [
+                {
+                    "title": "Examen civique",
+                    "link": "./projects/examen-civique.html",
+                    "picture": "quiz.webp",
+                    "techno": [
+                        "HTML",
+                        "CSS",
+                        "JavaScript"
+                    ],
+                    "description": {
+                        "en": "Practice for the civic exam: multi-year residence permit, resident card and naturalisation.",
+                        "fr": "Entraînement aux parcours carte de séjour pluriannuelle, carte de résident et naturalisation.",
+                        "sp": "Preparación para los trámites de residencia plurianual, tarjeta de residente y naturalización."
+                    }
+                }
             ]
         }
     ],
